@@ -4,6 +4,8 @@ MadFieldRunner takes particle representations and operator coefficients, builds 
 
 All six examples have [input files and rerun commands](input/README.md) and [saved results](output/README.md). To view a reference report offline, extract the ZIP and open `output/<example>/report.html`. Each `ranking.csv` includes every discovered history. Blank rates mark production channels without an integration.
 
+[Browse the interactive hadronic decay table](https://hengamehb.github.io/MadFieldRunner/table-decays/) to explore the allowed charge pairs, download model inputs and inspect the three ranked benchmarks.
+
 ## 1. Set up
 
 Download the [source ZIP](https://github.com/HengamehB/MadFieldRunner/archive/refs/heads/main.zip), extract it, and open a terminal in the extracted `MadFieldRunner-main` folder. To get the package with Git instead, run the following commands.
