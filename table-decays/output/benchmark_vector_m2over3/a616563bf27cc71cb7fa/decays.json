@@ -1,0 +1,1031 @@
+{
+  "approximation": "Tree-level MadWidth through 2-body decays; 1% adaptive target. Reported modes require BR ≥ 1e-08, without renormalizing their BRs or total widths. Unknown adaptive/body tails remain; total-width accuracy is not guaranteed.",
+  "benchmark_digest": "8d0ce408da5e8b6aa344062b1eed54aedcac38e85ba186410024dfe27f3a1824",
+  "coverage_notices": [
+    "x > d~ u~: retained perturbative partial width 0.0803732 GeV below the QCD scale; hadronization may matter.",
+    "ybar > xbar xbar: retained perturbative partial width 0.0143239 GeV below the QCD scale; hadronization may matter.",
+    "Hadronic branching fractions use inclusive calculated total widths. Omitted probability includes vetoed modes and allowed modes below min_br. The width card retains both.",
+    "Adaptive precision and the maximum body multiplicity can leave uncomputed contributions. Their probability is unknown; reported BRs use the computed total, not a guaranteed physical total."
+  ],
+  "hadronic_vetoed_probability": {
+    "-24": 0.33332059999999997,
+    "-6": 0.0,
+    "-9500001": 0.0,
+    "-9500002": 0.0,
+    "23": 0.30989209,
+    "24": 0.33332059999999997,
+    "6": 0.0,
+    "9500001": 0.0,
+    "9500002": 0.0
+  },
+  "model_digest": "157501c9369932c7d65775205b5ac5772ccac3e5ce440e8461e1053f2c753535",
+  "modes": [
+    {
+      "branching_ratio": 1.0,
+      "conjugated": false,
+      "daughters": [
+        24,
+        5
+      ],
+      "pdg": 6,
+      "primary_provenance": {
+        "matcher": "08e8a63c7c1e767ca8004aa1770c94dcbe9a7e0de7dda9ca081c55947f98cfc3",
+        "schema": "madwidth-primary-provenance-v1",
+        "settings": {
+          "max_body": 2,
+          "min_br": 1e-08,
+          "precision": 0.01
+        },
+        "sources": {
+          "VERSION": "572c8faa4254dccbc2c840d7651cdb826e582ae48e4a7997b12d9a708d3428f6",
+          "madgraph/core/base_objects.py": "d7e90eb12003b85d5964078ab6ccd934c5fb406d04ec14abd99e5d01d0f72127",
+          "madgraph/core/diagram_generation.py": "8134f4f15abea78b8f3dc7d208363f18735598b97f6e2c3cb3da02464285b640",
+          "madgraph/interface/madgraph_interface.py": "109f5c131c34a2dc6bf7bdb0f2635f3b32d65d7b14c46e2a258f6f682a219d3c",
+          "mg5decay/decay_objects.py": "18e1ffc56374b05d3c52099dc8fa24f168960f383ed30c9bf2ee14a86ef49191",
+          "models/import_ufo.py": "2d79e6b9018aca678177f302e1fee1876797068b590410afca0755abaf81a3dc",
+          "models/model_reader.py": "f02cc40e3dda46d837850c7ce9d70776edc6082b8029287d927dabedb426fb6d"
+        }
+      },
+      "process": "t > w+ b",
+      "width_gev": 1.466877
+    },
+    {
+      "branching_ratio": 1.0,
+      "conjugated": true,
+      "daughters": [
+        -24,
+        -5
+      ],
+      "pdg": -6,
+      "primary_provenance": {
+        "matcher": "08e8a63c7c1e767ca8004aa1770c94dcbe9a7e0de7dda9ca081c55947f98cfc3",
+        "schema": "madwidth-primary-provenance-v1",
+        "settings": {
+          "max_body": 2,
+          "min_br": 1e-08,
+          "precision": 0.01
+        },
+        "sources": {
+          "VERSION": "572c8faa4254dccbc2c840d7651cdb826e582ae48e4a7997b12d9a708d3428f6",
+          "madgraph/core/base_objects.py": "d7e90eb12003b85d5964078ab6ccd934c5fb406d04ec14abd99e5d01d0f72127",
+          "madgraph/core/diagram_generation.py": "8134f4f15abea78b8f3dc7d208363f18735598b97f6e2c3cb3da02464285b640",
+          "madgraph/interface/madgraph_interface.py": "109f5c131c34a2dc6bf7bdb0f2635f3b32d65d7b14c46e2a258f6f682a219d3c",
+          "mg5decay/decay_objects.py": "18e1ffc56374b05d3c52099dc8fa24f168960f383ed30c9bf2ee14a86ef49191",
+          "models/import_ufo.py": "2d79e6b9018aca678177f302e1fee1876797068b590410afca0755abaf81a3dc",
+          "models/model_reader.py": "f02cc40e3dda46d837850c7ce9d70776edc6082b8029287d927dabedb426fb6d"
+        }
+      },
+      "process": "t~ > w- b~",
+      "width_gev": 1.466877
+    },
+    {
+      "branching_ratio": 0.1520727,
+      "conjugated": false,
+      "daughters": [
+        1,
+        -1
+      ],
+      "pdg": 23,
+      "primary_provenance": {
+        "matcher": "08e8a63c7c1e767ca8004aa1770c94dcbe9a7e0de7dda9ca081c55947f98cfc3",
+        "schema": "madwidth-primary-provenance-v1",
+        "settings": {
+          "max_body": 2,
+          "min_br": 1e-08,
+          "precision": 0.01
+        },
+        "sources": {
+          "VERSION": "572c8faa4254dccbc2c840d7651cdb826e582ae48e4a7997b12d9a708d3428f6",
+          "madgraph/core/base_objects.py": "d7e90eb12003b85d5964078ab6ccd934c5fb406d04ec14abd99e5d01d0f72127",
+          "madgraph/core/diagram_generation.py": "8134f4f15abea78b8f3dc7d208363f18735598b97f6e2c3cb3da02464285b640",
+          "madgraph/interface/madgraph_interface.py": "109f5c131c34a2dc6bf7bdb0f2635f3b32d65d7b14c46e2a258f6f682a219d3c",
+          "mg5decay/decay_objects.py": "18e1ffc56374b05d3c52099dc8fa24f168960f383ed30c9bf2ee14a86ef49191",
+          "models/import_ufo.py": "2d79e6b9018aca678177f302e1fee1876797068b590410afca0755abaf81a3dc",
+          "models/model_reader.py": "f02cc40e3dda46d837850c7ce9d70776edc6082b8029287d927dabedb426fb6d"
+        }
+      },
+      "process": "z > d d~",
+      "width_gev": 0.3667379150292
+    },
+    {
+      "branching_ratio": 0.1520719,
+      "conjugated": false,
+      "daughters": [
+        3,
+        -3
+      ],
+      "pdg": 23,
+      "primary_provenance": {
+        "matcher": "08e8a63c7c1e767ca8004aa1770c94dcbe9a7e0de7dda9ca081c55947f98cfc3",
+        "schema": "madwidth-primary-provenance-v1",
+        "settings": {
+          "max_body": 2,
+          "min_br": 1e-08,
+          "precision": 0.01
+        },
+        "sources": {
+          "VERSION": "572c8faa4254dccbc2c840d7651cdb826e582ae48e4a7997b12d9a708d3428f6",
+          "madgraph/core/base_objects.py": "d7e90eb12003b85d5964078ab6ccd934c5fb406d04ec14abd99e5d01d0f72127",
+          "madgraph/core/diagram_generation.py": "8134f4f15abea78b8f3dc7d208363f18735598b97f6e2c3cb3da02464285b640",
+          "madgraph/interface/madgraph_interface.py": "109f5c131c34a2dc6bf7bdb0f2635f3b32d65d7b14c46e2a258f6f682a219d3c",
+          "mg5decay/decay_objects.py": "18e1ffc56374b05d3c52099dc8fa24f168960f383ed30c9bf2ee14a86ef49191",
+          "models/import_ufo.py": "2d79e6b9018aca678177f302e1fee1876797068b590410afca0755abaf81a3dc",
+          "models/model_reader.py": "f02cc40e3dda46d837850c7ce9d70776edc6082b8029287d927dabedb426fb6d"
+        }
+      },
+      "process": "z > s s~",
+      "width_gev": 0.3667359857524
+    },
+    {
+      "branching_ratio": 0.1504304,
+      "conjugated": false,
+      "daughters": [
+        5,
+        -5
+      ],
+      "pdg": 23,
+      "primary_provenance": {
+        "matcher": "08e8a63c7c1e767ca8004aa1770c94dcbe9a7e0de7dda9ca081c55947f98cfc3",
+        "schema": "madwidth-primary-provenance-v1",
+        "settings": {
+          "max_body": 2,
+          "min_br": 1e-08,
+          "precision": 0.01
+        },
+        "sources": {
+          "VERSION": "572c8faa4254dccbc2c840d7651cdb826e582ae48e4a7997b12d9a708d3428f6",
+          "madgraph/core/base_objects.py": "d7e90eb12003b85d5964078ab6ccd934c5fb406d04ec14abd99e5d01d0f72127",
+          "madgraph/core/diagram_generation.py": "8134f4f15abea78b8f3dc7d208363f18735598b97f6e2c3cb3da02464285b640",
+          "madgraph/interface/madgraph_interface.py": "109f5c131c34a2dc6bf7bdb0f2635f3b32d65d7b14c46e2a258f6f682a219d3c",
+          "mg5decay/decay_objects.py": "18e1ffc56374b05d3c52099dc8fa24f168960f383ed30c9bf2ee14a86ef49191",
+          "models/import_ufo.py": "2d79e6b9018aca678177f302e1fee1876797068b590410afca0755abaf81a3dc",
+          "models/model_reader.py": "f02cc40e3dda46d837850c7ce9d70776edc6082b8029287d927dabedb426fb6d"
+        }
+      },
+      "process": "z > b b~",
+      "width_gev": 0.36277735091839997
+    },
+    {
+      "branching_ratio": 0.1178265,
+      "conjugated": false,
+      "daughters": [
+        2,
+        -2
+      ],
+      "pdg": 23,
+      "primary_provenance": {
+        "matcher": "08e8a63c7c1e767ca8004aa1770c94dcbe9a7e0de7dda9ca081c55947f98cfc3",
+        "schema": "madwidth-primary-provenance-v1",
+        "settings": {
+          "max_body": 2,
+          "min_br": 1e-08,
+          "precision": 0.01
+        },
+        "sources": {
+          "VERSION": "572c8faa4254dccbc2c840d7651cdb826e582ae48e4a7997b12d9a708d3428f6",
+          "madgraph/core/base_objects.py": "d7e90eb12003b85d5964078ab6ccd934c5fb406d04ec14abd99e5d01d0f72127",
+          "madgraph/core/diagram_generation.py": "8134f4f15abea78b8f3dc7d208363f18735598b97f6e2c3cb3da02464285b640",
+          "madgraph/interface/madgraph_interface.py": "109f5c131c34a2dc6bf7bdb0f2635f3b32d65d7b14c46e2a258f6f682a219d3c",
+          "mg5decay/decay_objects.py": "18e1ffc56374b05d3c52099dc8fa24f168960f383ed30c9bf2ee14a86ef49191",
+          "models/import_ufo.py": "2d79e6b9018aca678177f302e1fee1876797068b590410afca0755abaf81a3dc",
+          "models/model_reader.py": "f02cc40e3dda46d837850c7ce9d70776edc6082b8029287d927dabedb426fb6d"
+        }
+      },
+      "process": "z > u u~",
+      "width_gev": 0.284149916094
+    },
+    {
+      "branching_ratio": 0.1177064,
+      "conjugated": false,
+      "daughters": [
+        4,
+        -4
+      ],
+      "pdg": 23,
+      "primary_provenance": {
+        "matcher": "08e8a63c7c1e767ca8004aa1770c94dcbe9a7e0de7dda9ca081c55947f98cfc3",
+        "schema": "madwidth-primary-provenance-v1",
+        "settings": {
+          "max_body": 2,
+          "min_br": 1e-08,
+          "precision": 0.01
+        },
+        "sources": {
+          "VERSION": "572c8faa4254dccbc2c840d7651cdb826e582ae48e4a7997b12d9a708d3428f6",
+          "madgraph/core/base_objects.py": "d7e90eb12003b85d5964078ab6ccd934c5fb406d04ec14abd99e5d01d0f72127",
+          "madgraph/core/diagram_generation.py": "8134f4f15abea78b8f3dc7d208363f18735598b97f6e2c3cb3da02464285b640",
+          "madgraph/interface/madgraph_interface.py": "109f5c131c34a2dc6bf7bdb0f2635f3b32d65d7b14c46e2a258f6f682a219d3c",
+          "mg5decay/decay_objects.py": "18e1ffc56374b05d3c52099dc8fa24f168960f383ed30c9bf2ee14a86ef49191",
+          "models/import_ufo.py": "2d79e6b9018aca678177f302e1fee1876797068b590410afca0755abaf81a3dc",
+          "models/model_reader.py": "f02cc40e3dda46d837850c7ce9d70776edc6082b8029287d927dabedb426fb6d"
+        }
+      },
+      "process": "z > c c~",
+      "width_gev": 0.2838602834144
+    },
+    {
+      "branching_ratio": 0.3334034,
+      "conjugated": false,
+      "daughters": [
+        2,
+        -1
+      ],
+      "pdg": 24,
+      "primary_provenance": {
+        "matcher": "08e8a63c7c1e767ca8004aa1770c94dcbe9a7e0de7dda9ca081c55947f98cfc3",
+        "schema": "madwidth-primary-provenance-v1",
+        "settings": {
+          "max_body": 2,
+          "min_br": 1e-08,
+          "precision": 0.01
+        },
+        "sources": {
+          "VERSION": "572c8faa4254dccbc2c840d7651cdb826e582ae48e4a7997b12d9a708d3428f6",
+          "madgraph/core/base_objects.py": "d7e90eb12003b85d5964078ab6ccd934c5fb406d04ec14abd99e5d01d0f72127",
+          "madgraph/core/diagram_generation.py": "8134f4f15abea78b8f3dc7d208363f18735598b97f6e2c3cb3da02464285b640",
+          "madgraph/interface/madgraph_interface.py": "109f5c131c34a2dc6bf7bdb0f2635f3b32d65d7b14c46e2a258f6f682a219d3c",
+          "mg5decay/decay_objects.py": "18e1ffc56374b05d3c52099dc8fa24f168960f383ed30c9bf2ee14a86ef49191",
+          "models/import_ufo.py": "2d79e6b9018aca678177f302e1fee1876797068b590410afca0755abaf81a3dc",
+          "models/model_reader.py": "f02cc40e3dda46d837850c7ce9d70776edc6082b8029287d927dabedb426fb6d"
+        }
+      },
+      "process": "w+ > u d~",
+      "width_gev": 0.6676483101816001
+    },
+    {
+      "branching_ratio": 0.3334034,
+      "conjugated": true,
+      "daughters": [
+        -2,
+        1
+      ],
+      "pdg": -24,
+      "primary_provenance": {
+        "matcher": "08e8a63c7c1e767ca8004aa1770c94dcbe9a7e0de7dda9ca081c55947f98cfc3",
+        "schema": "madwidth-primary-provenance-v1",
+        "settings": {
+          "max_body": 2,
+          "min_br": 1e-08,
+          "precision": 0.01
+        },
+        "sources": {
+          "VERSION": "572c8faa4254dccbc2c840d7651cdb826e582ae48e4a7997b12d9a708d3428f6",
+          "madgraph/core/base_objects.py": "d7e90eb12003b85d5964078ab6ccd934c5fb406d04ec14abd99e5d01d0f72127",
+          "madgraph/core/diagram_generation.py": "8134f4f15abea78b8f3dc7d208363f18735598b97f6e2c3cb3da02464285b640",
+          "madgraph/interface/madgraph_interface.py": "109f5c131c34a2dc6bf7bdb0f2635f3b32d65d7b14c46e2a258f6f682a219d3c",
+          "mg5decay/decay_objects.py": "18e1ffc56374b05d3c52099dc8fa24f168960f383ed30c9bf2ee14a86ef49191",
+          "models/import_ufo.py": "2d79e6b9018aca678177f302e1fee1876797068b590410afca0755abaf81a3dc",
+          "models/model_reader.py": "f02cc40e3dda46d837850c7ce9d70776edc6082b8029287d927dabedb426fb6d"
+        }
+      },
+      "process": "w- > u~ d",
+      "width_gev": 0.6676483101816001
+    },
+    {
+      "branching_ratio": 0.333276,
+      "conjugated": false,
+      "daughters": [
+        4,
+        -3
+      ],
+      "pdg": 24,
+      "primary_provenance": {
+        "matcher": "08e8a63c7c1e767ca8004aa1770c94dcbe9a7e0de7dda9ca081c55947f98cfc3",
+        "schema": "madwidth-primary-provenance-v1",
+        "settings": {
+          "max_body": 2,
+          "min_br": 1e-08,
+          "precision": 0.01
+        },
+        "sources": {
+          "VERSION": "572c8faa4254dccbc2c840d7651cdb826e582ae48e4a7997b12d9a708d3428f6",
+          "madgraph/core/base_objects.py": "d7e90eb12003b85d5964078ab6ccd934c5fb406d04ec14abd99e5d01d0f72127",
+          "madgraph/core/diagram_generation.py": "8134f4f15abea78b8f3dc7d208363f18735598b97f6e2c3cb3da02464285b640",
+          "madgraph/interface/madgraph_interface.py": "109f5c131c34a2dc6bf7bdb0f2635f3b32d65d7b14c46e2a258f6f682a219d3c",
+          "mg5decay/decay_objects.py": "18e1ffc56374b05d3c52099dc8fa24f168960f383ed30c9bf2ee14a86ef49191",
+          "models/import_ufo.py": "2d79e6b9018aca678177f302e1fee1876797068b590410afca0755abaf81a3dc",
+          "models/model_reader.py": "f02cc40e3dda46d837850c7ce9d70776edc6082b8029287d927dabedb426fb6d"
+        }
+      },
+      "process": "w+ > c s~",
+      "width_gev": 0.6673931886240001
+    },
+    {
+      "branching_ratio": 0.333276,
+      "conjugated": true,
+      "daughters": [
+        -4,
+        3
+      ],
+      "pdg": -24,
+      "primary_provenance": {
+        "matcher": "08e8a63c7c1e767ca8004aa1770c94dcbe9a7e0de7dda9ca081c55947f98cfc3",
+        "schema": "madwidth-primary-provenance-v1",
+        "settings": {
+          "max_body": 2,
+          "min_br": 1e-08,
+          "precision": 0.01
+        },
+        "sources": {
+          "VERSION": "572c8faa4254dccbc2c840d7651cdb826e582ae48e4a7997b12d9a708d3428f6",
+          "madgraph/core/base_objects.py": "d7e90eb12003b85d5964078ab6ccd934c5fb406d04ec14abd99e5d01d0f72127",
+          "madgraph/core/diagram_generation.py": "8134f4f15abea78b8f3dc7d208363f18735598b97f6e2c3cb3da02464285b640",
+          "madgraph/interface/madgraph_interface.py": "109f5c131c34a2dc6bf7bdb0f2635f3b32d65d7b14c46e2a258f6f682a219d3c",
+          "mg5decay/decay_objects.py": "18e1ffc56374b05d3c52099dc8fa24f168960f383ed30c9bf2ee14a86ef49191",
+          "models/import_ufo.py": "2d79e6b9018aca678177f302e1fee1876797068b590410afca0755abaf81a3dc",
+          "models/model_reader.py": "f02cc40e3dda46d837850c7ce9d70776edc6082b8029287d927dabedb426fb6d"
+        }
+      },
+      "process": "w- > c~ s",
+      "width_gev": 0.6673931886240001
+    },
+    {
+      "branching_ratio": 1.0,
+      "conjugated": false,
+      "daughters": [
+        -1,
+        -2
+      ],
+      "pdg": 9500001,
+      "primary_provenance": {
+        "matcher": "08e8a63c7c1e767ca8004aa1770c94dcbe9a7e0de7dda9ca081c55947f98cfc3",
+        "schema": "madwidth-primary-provenance-v1",
+        "settings": {
+          "max_body": 2,
+          "min_br": 1e-08,
+          "precision": 0.01
+        },
+        "sources": {
+          "VERSION": "572c8faa4254dccbc2c840d7651cdb826e582ae48e4a7997b12d9a708d3428f6",
+          "madgraph/core/base_objects.py": "d7e90eb12003b85d5964078ab6ccd934c5fb406d04ec14abd99e5d01d0f72127",
+          "madgraph/core/diagram_generation.py": "8134f4f15abea78b8f3dc7d208363f18735598b97f6e2c3cb3da02464285b640",
+          "madgraph/interface/madgraph_interface.py": "109f5c131c34a2dc6bf7bdb0f2635f3b32d65d7b14c46e2a258f6f682a219d3c",
+          "mg5decay/decay_objects.py": "18e1ffc56374b05d3c52099dc8fa24f168960f383ed30c9bf2ee14a86ef49191",
+          "models/import_ufo.py": "2d79e6b9018aca678177f302e1fee1876797068b590410afca0755abaf81a3dc",
+          "models/model_reader.py": "f02cc40e3dda46d837850c7ce9d70776edc6082b8029287d927dabedb426fb6d"
+        }
+      },
+      "process": "x > d~ u~",
+      "width_gev": 0.08037325
+    },
+    {
+      "branching_ratio": 1.0,
+      "conjugated": true,
+      "daughters": [
+        1,
+        2
+      ],
+      "pdg": -9500001,
+      "primary_provenance": {
+        "matcher": "08e8a63c7c1e767ca8004aa1770c94dcbe9a7e0de7dda9ca081c55947f98cfc3",
+        "schema": "madwidth-primary-provenance-v1",
+        "settings": {
+          "max_body": 2,
+          "min_br": 1e-08,
+          "precision": 0.01
+        },
+        "sources": {
+          "VERSION": "572c8faa4254dccbc2c840d7651cdb826e582ae48e4a7997b12d9a708d3428f6",
+          "madgraph/core/base_objects.py": "d7e90eb12003b85d5964078ab6ccd934c5fb406d04ec14abd99e5d01d0f72127",
+          "madgraph/core/diagram_generation.py": "8134f4f15abea78b8f3dc7d208363f18735598b97f6e2c3cb3da02464285b640",
+          "madgraph/interface/madgraph_interface.py": "109f5c131c34a2dc6bf7bdb0f2635f3b32d65d7b14c46e2a258f6f682a219d3c",
+          "mg5decay/decay_objects.py": "18e1ffc56374b05d3c52099dc8fa24f168960f383ed30c9bf2ee14a86ef49191",
+          "models/import_ufo.py": "2d79e6b9018aca678177f302e1fee1876797068b590410afca0755abaf81a3dc",
+          "models/model_reader.py": "f02cc40e3dda46d837850c7ce9d70776edc6082b8029287d927dabedb426fb6d"
+        }
+      },
+      "process": "xbar > d u",
+      "width_gev": 0.08037325
+    },
+    {
+      "branching_ratio": 1.0,
+      "conjugated": false,
+      "daughters": [
+        -9500001,
+        -9500001
+      ],
+      "pdg": 9500002,
+      "primary_provenance": {
+        "matcher": "08e8a63c7c1e767ca8004aa1770c94dcbe9a7e0de7dda9ca081c55947f98cfc3",
+        "schema": "madwidth-primary-provenance-v1",
+        "settings": {
+          "max_body": 2,
+          "min_br": 1e-08,
+          "precision": 0.01
+        },
+        "sources": {
+          "VERSION": "572c8faa4254dccbc2c840d7651cdb826e582ae48e4a7997b12d9a708d3428f6",
+          "madgraph/core/base_objects.py": "d7e90eb12003b85d5964078ab6ccd934c5fb406d04ec14abd99e5d01d0f72127",
+          "madgraph/core/diagram_generation.py": "8134f4f15abea78b8f3dc7d208363f18735598b97f6e2c3cb3da02464285b640",
+          "madgraph/interface/madgraph_interface.py": "109f5c131c34a2dc6bf7bdb0f2635f3b32d65d7b14c46e2a258f6f682a219d3c",
+          "mg5decay/decay_objects.py": "18e1ffc56374b05d3c52099dc8fa24f168960f383ed30c9bf2ee14a86ef49191",
+          "models/import_ufo.py": "2d79e6b9018aca678177f302e1fee1876797068b590410afca0755abaf81a3dc",
+          "models/model_reader.py": "f02cc40e3dda46d837850c7ce9d70776edc6082b8029287d927dabedb426fb6d"
+        }
+      },
+      "process": "ybar > xbar xbar",
+      "width_gev": 0.01432394
+    },
+    {
+      "branching_ratio": 1.0,
+      "conjugated": true,
+      "daughters": [
+        9500001,
+        9500001
+      ],
+      "pdg": -9500002,
+      "primary_provenance": {
+        "matcher": "08e8a63c7c1e767ca8004aa1770c94dcbe9a7e0de7dda9ca081c55947f98cfc3",
+        "schema": "madwidth-primary-provenance-v1",
+        "settings": {
+          "max_body": 2,
+          "min_br": 1e-08,
+          "precision": 0.01
+        },
+        "sources": {
+          "VERSION": "572c8faa4254dccbc2c840d7651cdb826e582ae48e4a7997b12d9a708d3428f6",
+          "madgraph/core/base_objects.py": "d7e90eb12003b85d5964078ab6ccd934c5fb406d04ec14abd99e5d01d0f72127",
+          "madgraph/core/diagram_generation.py": "8134f4f15abea78b8f3dc7d208363f18735598b97f6e2c3cb3da02464285b640",
+          "madgraph/interface/madgraph_interface.py": "109f5c131c34a2dc6bf7bdb0f2635f3b32d65d7b14c46e2a258f6f682a219d3c",
+          "mg5decay/decay_objects.py": "18e1ffc56374b05d3c52099dc8fa24f168960f383ed30c9bf2ee14a86ef49191",
+          "models/import_ufo.py": "2d79e6b9018aca678177f302e1fee1876797068b590410afca0755abaf81a3dc",
+          "models/model_reader.py": "f02cc40e3dda46d837850c7ce9d70776edc6082b8029287d927dabedb426fb6d"
+        }
+      },
+      "process": "y > x x",
+      "width_gev": 0.01432394
+    }
+  ],
+  "omitted_probability": {
+    "-24": 0.33332059999999997,
+    "-6": 0.0,
+    "-9500001": 0.0,
+    "-9500002": 0.0,
+    "23": 0.30989209,
+    "24": 0.33332059999999997,
+    "6": 0.0,
+    "9500001": 0.0,
+    "9500002": 0.0
+  },
+  "parameter_card": "decays/ce3d20f4194b08a9/attempt-b3a834a982/param_card.dat",
+  "particles": {
+    "-1": {
+      "aliases": [
+        "d~"
+      ],
+      "anti_pdg": 1,
+      "antiname": "d",
+      "charge": 0.3333333333333333,
+      "color": -3,
+      "is_new": false,
+      "mass_gev": 0.00504,
+      "name": "d~",
+      "pdg": -1,
+      "spin": 2
+    },
+    "-11": {
+      "aliases": [
+        "e+"
+      ],
+      "anti_pdg": 11,
+      "antiname": "e-",
+      "charge": 1.0,
+      "color": 1,
+      "is_new": false,
+      "mass_gev": 0.000511,
+      "name": "e+",
+      "pdg": -11,
+      "spin": 2
+    },
+    "-12": {
+      "aliases": [
+        "ve~"
+      ],
+      "anti_pdg": 12,
+      "antiname": "ve",
+      "charge": -0.0,
+      "color": 1,
+      "is_new": false,
+      "mass_gev": 0.0,
+      "name": "ve~",
+      "pdg": -12,
+      "spin": 2
+    },
+    "-13": {
+      "aliases": [
+        "mu+"
+      ],
+      "anti_pdg": 13,
+      "antiname": "mu-",
+      "charge": 1.0,
+      "color": 1,
+      "is_new": false,
+      "mass_gev": 0.10566,
+      "name": "mu+",
+      "pdg": -13,
+      "spin": 2
+    },
+    "-14": {
+      "aliases": [
+        "vm~"
+      ],
+      "anti_pdg": 14,
+      "antiname": "vm",
+      "charge": -0.0,
+      "color": 1,
+      "is_new": false,
+      "mass_gev": 0.0,
+      "name": "vm~",
+      "pdg": -14,
+      "spin": 2
+    },
+    "-15": {
+      "aliases": [
+        "ta+"
+      ],
+      "anti_pdg": 15,
+      "antiname": "ta-",
+      "charge": 1.0,
+      "color": 1,
+      "is_new": false,
+      "mass_gev": 1.777,
+      "name": "ta+",
+      "pdg": -15,
+      "spin": 2
+    },
+    "-16": {
+      "aliases": [
+        "vt~"
+      ],
+      "anti_pdg": 16,
+      "antiname": "vt",
+      "charge": -0.0,
+      "color": 1,
+      "is_new": false,
+      "mass_gev": 0.0,
+      "name": "vt~",
+      "pdg": -16,
+      "spin": 2
+    },
+    "-2": {
+      "aliases": [
+        "u~"
+      ],
+      "anti_pdg": 2,
+      "antiname": "u",
+      "charge": -0.6666666666666666,
+      "color": -3,
+      "is_new": false,
+      "mass_gev": 0.00255,
+      "name": "u~",
+      "pdg": -2,
+      "spin": 2
+    },
+    "-24": {
+      "aliases": [
+        "w-"
+      ],
+      "anti_pdg": 24,
+      "antiname": "w+",
+      "charge": -1.0,
+      "color": 1,
+      "is_new": false,
+      "mass_gev": 79.82435974619784,
+      "name": "w-",
+      "pdg": -24,
+      "spin": 3
+    },
+    "-3": {
+      "aliases": [
+        "s~"
+      ],
+      "anti_pdg": 3,
+      "antiname": "s",
+      "charge": 0.3333333333333333,
+      "color": -3,
+      "is_new": false,
+      "mass_gev": 0.101,
+      "name": "s~",
+      "pdg": -3,
+      "spin": 2
+    },
+    "-4": {
+      "aliases": [
+        "c~"
+      ],
+      "anti_pdg": 4,
+      "antiname": "c",
+      "charge": -0.6666666666666666,
+      "color": -3,
+      "is_new": false,
+      "mass_gev": 1.27,
+      "name": "c~",
+      "pdg": -4,
+      "spin": 2
+    },
+    "-5": {
+      "aliases": [
+        "b~"
+      ],
+      "anti_pdg": 5,
+      "antiname": "b",
+      "charge": 0.3333333333333333,
+      "color": -3,
+      "is_new": false,
+      "mass_gev": 4.7,
+      "name": "b~",
+      "pdg": -5,
+      "spin": 2
+    },
+    "-6": {
+      "aliases": [
+        "t~"
+      ],
+      "anti_pdg": 6,
+      "antiname": "t",
+      "charge": -0.6666666666666666,
+      "color": -3,
+      "is_new": false,
+      "mass_gev": 172.0,
+      "name": "t~",
+      "pdg": -6,
+      "spin": 2
+    },
+    "-9500001": {
+      "aliases": [
+        "xbar"
+      ],
+      "anti_pdg": 9500001,
+      "antiname": "x",
+      "charge": 0.3333333333333333,
+      "color": -3,
+      "is_new": true,
+      "mass_gev": 400.0,
+      "name": "xbar",
+      "pdg": -9500001,
+      "spin": 1
+    },
+    "-9500002": {
+      "aliases": [
+        "y"
+      ],
+      "anti_pdg": 9500002,
+      "antiname": "ybar",
+      "charge": -0.6666666666666666,
+      "color": -3,
+      "is_new": true,
+      "mass_gev": 1000.0,
+      "name": "y",
+      "pdg": -9500002,
+      "spin": 3
+    },
+    "1": {
+      "aliases": [
+        "d"
+      ],
+      "anti_pdg": -1,
+      "antiname": "d~",
+      "charge": -0.3333333333333333,
+      "color": 3,
+      "is_new": false,
+      "mass_gev": 0.00504,
+      "name": "d",
+      "pdg": 1,
+      "spin": 2
+    },
+    "11": {
+      "aliases": [
+        "e-"
+      ],
+      "anti_pdg": -11,
+      "antiname": "e+",
+      "charge": -1.0,
+      "color": 1,
+      "is_new": false,
+      "mass_gev": 0.000511,
+      "name": "e-",
+      "pdg": 11,
+      "spin": 2
+    },
+    "12": {
+      "aliases": [
+        "ve"
+      ],
+      "anti_pdg": -12,
+      "antiname": "ve~",
+      "charge": 0.0,
+      "color": 1,
+      "is_new": false,
+      "mass_gev": 0.0,
+      "name": "ve",
+      "pdg": 12,
+      "spin": 2
+    },
+    "13": {
+      "aliases": [
+        "mu-"
+      ],
+      "anti_pdg": -13,
+      "antiname": "mu+",
+      "charge": -1.0,
+      "color": 1,
+      "is_new": false,
+      "mass_gev": 0.10566,
+      "name": "mu-",
+      "pdg": 13,
+      "spin": 2
+    },
+    "14": {
+      "aliases": [
+        "vm"
+      ],
+      "anti_pdg": -14,
+      "antiname": "vm~",
+      "charge": 0.0,
+      "color": 1,
+      "is_new": false,
+      "mass_gev": 0.0,
+      "name": "vm",
+      "pdg": 14,
+      "spin": 2
+    },
+    "15": {
+      "aliases": [
+        "ta-"
+      ],
+      "anti_pdg": -15,
+      "antiname": "ta+",
+      "charge": -1.0,
+      "color": 1,
+      "is_new": false,
+      "mass_gev": 1.777,
+      "name": "ta-",
+      "pdg": 15,
+      "spin": 2
+    },
+    "16": {
+      "aliases": [
+        "vt"
+      ],
+      "anti_pdg": -16,
+      "antiname": "vt~",
+      "charge": 0.0,
+      "color": 1,
+      "is_new": false,
+      "mass_gev": 0.0,
+      "name": "vt",
+      "pdg": 16,
+      "spin": 2
+    },
+    "2": {
+      "aliases": [
+        "u"
+      ],
+      "anti_pdg": -2,
+      "antiname": "u~",
+      "charge": 0.6666666666666666,
+      "color": 3,
+      "is_new": false,
+      "mass_gev": 0.00255,
+      "name": "u",
+      "pdg": 2,
+      "spin": 2
+    },
+    "21": {
+      "aliases": [
+        "g"
+      ],
+      "anti_pdg": 21,
+      "antiname": "g",
+      "charge": 0.0,
+      "color": 8,
+      "is_new": false,
+      "mass_gev": 0.0,
+      "name": "g",
+      "pdg": 21,
+      "spin": 3
+    },
+    "22": {
+      "aliases": [
+        "a"
+      ],
+      "anti_pdg": 22,
+      "antiname": "a",
+      "charge": 0.0,
+      "color": 1,
+      "is_new": false,
+      "mass_gev": 0.0,
+      "name": "a",
+      "pdg": 22,
+      "spin": 3
+    },
+    "23": {
+      "aliases": [
+        "z"
+      ],
+      "anti_pdg": 23,
+      "antiname": "z",
+      "charge": 0.0,
+      "color": 1,
+      "is_new": false,
+      "mass_gev": 91.1876,
+      "name": "z",
+      "pdg": 23,
+      "spin": 3
+    },
+    "24": {
+      "aliases": [
+        "w+"
+      ],
+      "anti_pdg": -24,
+      "antiname": "w-",
+      "charge": 1.0,
+      "color": 1,
+      "is_new": false,
+      "mass_gev": 79.82435974619784,
+      "name": "w+",
+      "pdg": 24,
+      "spin": 3
+    },
+    "25": {
+      "aliases": [
+        "h"
+      ],
+      "anti_pdg": 25,
+      "antiname": "h",
+      "charge": 0.0,
+      "color": 1,
+      "is_new": false,
+      "mass_gev": 125.0,
+      "name": "h",
+      "pdg": 25,
+      "spin": 1
+    },
+    "3": {
+      "aliases": [
+        "s"
+      ],
+      "anti_pdg": -3,
+      "antiname": "s~",
+      "charge": -0.3333333333333333,
+      "color": 3,
+      "is_new": false,
+      "mass_gev": 0.101,
+      "name": "s",
+      "pdg": 3,
+      "spin": 2
+    },
+    "4": {
+      "aliases": [
+        "c"
+      ],
+      "anti_pdg": -4,
+      "antiname": "c~",
+      "charge": 0.6666666666666666,
+      "color": 3,
+      "is_new": false,
+      "mass_gev": 1.27,
+      "name": "c",
+      "pdg": 4,
+      "spin": 2
+    },
+    "5": {
+      "aliases": [
+        "b"
+      ],
+      "anti_pdg": -5,
+      "antiname": "b~",
+      "charge": -0.3333333333333333,
+      "color": 3,
+      "is_new": false,
+      "mass_gev": 4.7,
+      "name": "b",
+      "pdg": 5,
+      "spin": 2
+    },
+    "6": {
+      "aliases": [
+        "t"
+      ],
+      "anti_pdg": -6,
+      "antiname": "t~",
+      "charge": 0.6666666666666666,
+      "color": 3,
+      "is_new": false,
+      "mass_gev": 172.0,
+      "name": "t",
+      "pdg": 6,
+      "spin": 2
+    },
+    "9500001": {
+      "aliases": [
+        "x"
+      ],
+      "anti_pdg": -9500001,
+      "antiname": "xbar",
+      "charge": -0.3333333333333333,
+      "color": 3,
+      "is_new": true,
+      "mass_gev": 400.0,
+      "name": "x",
+      "pdg": 9500001,
+      "spin": 1
+    },
+    "9500002": {
+      "aliases": [
+        "ybar"
+      ],
+      "anti_pdg": -9500002,
+      "antiname": "y",
+      "charge": 0.6666666666666666,
+      "color": 3,
+      "is_new": true,
+      "mass_gev": 1000.0,
+      "name": "ybar",
+      "pdg": 9500002,
+      "spin": 3
+    }
+  },
+  "run_directory": "decays/ce3d20f4194b08a9/attempt-b3a834a982",
+  "settings": {
+    "max_body": 2,
+    "min_br": 1e-08,
+    "precision": 0.01
+  },
+  "source_benchmark_digest": "8d0ce408da5e8b6aa344062b1eed54aedcac38e85ba186410024dfe27f3a1824",
+  "source_parameter_card": "export/befb46e4f121ccf8/attempt-69b30ddab9/madgraph_import/param_card.dat",
+  "source_width_digest": "6b80aca32aed3ef69adc3c4c077de3a74513ca9eb2c9a57f1bbe4fb41fcfbeaa",
+  "total_widths": {
+    "-24": 2.002524,
+    "-6": 1.466877,
+    "-9500001": 0.08037325,
+    "-9500002": 0.01432394,
+    "23": 2.411596,
+    "24": 2.002524,
+    "6": 1.466877,
+    "9500001": 0.08037325,
+    "9500002": 0.01432394
+  },
+  "two_body": [
+    {
+      "branching_ratio": 1.0,
+      "conjugated": false,
+      "daughters": [
+        -1,
+        -2
+      ],
+      "pdg": 9500001,
+      "primary_provenance": {
+        "matcher": "08e8a63c7c1e767ca8004aa1770c94dcbe9a7e0de7dda9ca081c55947f98cfc3",
+        "schema": "madwidth-primary-provenance-v1",
+        "settings": {
+          "max_body": 2,
+          "min_br": 1e-08,
+          "precision": 0.01
+        },
+        "sources": {
+          "VERSION": "572c8faa4254dccbc2c840d7651cdb826e582ae48e4a7997b12d9a708d3428f6",
+          "madgraph/core/base_objects.py": "d7e90eb12003b85d5964078ab6ccd934c5fb406d04ec14abd99e5d01d0f72127",
+          "madgraph/core/diagram_generation.py": "8134f4f15abea78b8f3dc7d208363f18735598b97f6e2c3cb3da02464285b640",
+          "madgraph/interface/madgraph_interface.py": "109f5c131c34a2dc6bf7bdb0f2635f3b32d65d7b14c46e2a258f6f682a219d3c",
+          "mg5decay/decay_objects.py": "18e1ffc56374b05d3c52099dc8fa24f168960f383ed30c9bf2ee14a86ef49191",
+          "models/import_ufo.py": "2d79e6b9018aca678177f302e1fee1876797068b590410afca0755abaf81a3dc",
+          "models/model_reader.py": "f02cc40e3dda46d837850c7ce9d70776edc6082b8029287d927dabedb426fb6d"
+        }
+      },
+      "process": "x > d~ u~",
+      "width_gev": 0.08037325
+    },
+    {
+      "branching_ratio": 1.0,
+      "conjugated": false,
+      "daughters": [
+        -9500001,
+        -9500001
+      ],
+      "pdg": 9500002,
+      "primary_provenance": {
+        "matcher": "08e8a63c7c1e767ca8004aa1770c94dcbe9a7e0de7dda9ca081c55947f98cfc3",
+        "schema": "madwidth-primary-provenance-v1",
+        "settings": {
+          "max_body": 2,
+          "min_br": 1e-08,
+          "precision": 0.01
+        },
+        "sources": {
+          "VERSION": "572c8faa4254dccbc2c840d7651cdb826e582ae48e4a7997b12d9a708d3428f6",
+          "madgraph/core/base_objects.py": "d7e90eb12003b85d5964078ab6ccd934c5fb406d04ec14abd99e5d01d0f72127",
+          "madgraph/core/diagram_generation.py": "8134f4f15abea78b8f3dc7d208363f18735598b97f6e2c3cb3da02464285b640",
+          "madgraph/interface/madgraph_interface.py": "109f5c131c34a2dc6bf7bdb0f2635f3b32d65d7b14c46e2a258f6f682a219d3c",
+          "mg5decay/decay_objects.py": "18e1ffc56374b05d3c52099dc8fa24f168960f383ed30c9bf2ee14a86ef49191",
+          "models/import_ufo.py": "2d79e6b9018aca678177f302e1fee1876797068b590410afca0755abaf81a3dc",
+          "models/model_reader.py": "f02cc40e3dda46d837850c7ce9d70776edc6082b8029287d927dabedb426fb6d"
+        }
+      },
+      "process": "ybar > xbar xbar",
+      "width_gev": 0.01432394
+    }
+  ],
+  "ufo": "export/befb46e4f121ccf8/attempt-69b30ddab9/benchmark_vector_m2over3_UFO",
+  "width_digest": "c78186bf3eba27f1da4aa1d5326aa2680bf2acaa9bd7b7de7eb98ebf81c87bb3"
+}

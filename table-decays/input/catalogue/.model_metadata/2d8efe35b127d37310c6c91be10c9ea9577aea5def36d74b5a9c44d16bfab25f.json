@@ -1,0 +1,528 @@
+{
+  "metadata": {
+    "$dict": [
+      [
+        "_input_bindings",
+        {
+          "$dict": [
+            [
+              "schema",
+              "operator-table-bindings-v1"
+            ],
+            [
+              "context",
+              "e6f7d012e561bb861f51afa7e77833c765d3218d4383a8163251f5599da0a017"
+            ],
+            [
+              "catalogue_fingerprint",
+              "4d3617792645d66803e76ec0c419916f2cb011fe39073a58c88687d379d42fc1"
+            ],
+            [
+              "operator_ids",
+              {
+                "$dict": [
+                  [
+                    "O0001",
+                    "X X†"
+                  ],
+                  [
+                    "O0002",
+                    "Y_L Y_Rc"
+                  ],
+                  [
+                    "O0005",
+                    "X Y_Rc uc"
+                  ],
+                  [
+                    "O0006",
+                    "X dc† uc†"
+                  ],
+                  [
+                    "O0007",
+                    "X^2 X†^2"
+                  ],
+                  [
+                    "O0008",
+                    "D(Y_L) Y_L†"
+                  ],
+                  [
+                    "O0009",
+                    "D(Y_Rc) Y_Rc†"
+                  ],
+                  [
+                    "O0010",
+                    "D(X) D(X†)"
+                  ]
+                ]
+              }
+            ],
+            [
+              "coefficients",
+              {
+                "$dict": [
+                  [
+                    "X X†",
+                    "49d45e090164c7c5d04b49e307287eeeb31ee32f7dfca99e68121ad200f1c292"
+                  ],
+                  [
+                    "Y_L Y_Rc",
+                    "e937b567c8d106c27628765344c24b354e35ff9b4caa2a2aa177ea2b927d8395"
+                  ],
+                  [
+                    "X Y_Rc uc",
+                    "458048ab2abe9d4166f118acb88df4be5aa7c5aa46081ebc4c917874e5d4fad9"
+                  ],
+                  [
+                    "X dc† uc†",
+                    "73c4889b51982c21baccaf9bc5001bebb03c4101fde5ae23c08a051f7f955c94"
+                  ],
+                  [
+                    "X^2 X†^2",
+                    "8ff9cba988b880adfc833618b76d0f75bff39da858687ca11e6040ebea744015"
+                  ],
+                  [
+                    "D(Y_L) Y_L†",
+                    "f07ef0ed7ab9c160dde9093eea849765b3b9f3533515da9540ad412362ada75b"
+                  ],
+                  [
+                    "D(Y_Rc) Y_Rc†",
+                    "4154b695d8378527fec67d6e35fb168e29d19ca4a69b8bb8c13bf8abb37d6567"
+                  ],
+                  [
+                    "D(X) D(X†)",
+                    "0c4ab59c1e446a360fc45e6208be32b905e3fe04dab39dbc7cd12deacc905259"
+                  ]
+                ]
+              }
+            ],
+            [
+              "table_selection",
+              {
+                "$dict": [
+                  [
+                    "fields",
+                    {
+                      "$tuple": [
+                        {
+                          "$dict": [
+                            [
+                              "spin",
+                              "scalar"
+                            ],
+                            [
+                              "su2",
+                              1
+                            ],
+                            [
+                              "su3",
+                              "6bar"
+                            ],
+                            [
+                              "hypercharge",
+                              "-1/3"
+                            ],
+                            [
+                              "boson_kind",
+                              "complex"
+                            ]
+                          ]
+                        },
+                        {
+                          "$dict": [
+                            [
+                              "spin",
+                              "fermion"
+                            ],
+                            [
+                              "su2",
+                              1
+                            ],
+                            [
+                              "su3",
+                              "8"
+                            ],
+                            [
+                              "hypercharge",
+                              "-1"
+                            ],
+                            [
+                              "fermion_kind",
+                              "dirac"
+                            ]
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  [
+                    "sm_generations",
+                    3
+                  ],
+                  [
+                    "compiler_limits",
+                    {
+                      "$dict": []
+                    }
+                  ],
+                  [
+                    "first_generation_quarks",
+                    true
+                  ]
+                ]
+              }
+            ]
+          ]
+        }
+      ],
+      [
+        "_input_provenance",
+        {
+          "$dict": [
+            [
+              "schema",
+              "model-input-origins-v1"
+            ],
+            [
+              "profile",
+              "coefficient-seeds-v1"
+            ],
+            [
+              "coefficients",
+              {
+                "$dict": [
+                  [
+                    "X X†",
+                    {
+                      "$dict": [
+                        [
+                          "profile",
+                          "coefficient-seeds-v1"
+                        ],
+                        [
+                          "role",
+                          "quadratic"
+                        ],
+                        [
+                          "units",
+                          "GeV^2"
+                        ],
+                        [
+                          "value",
+                          -40000.0
+                        ],
+                        [
+                          "reason",
+                          "Reference mass 200 GeV before VEV shifts/mixing; actual masses are derived."
+                        ],
+                        [
+                          "origin",
+                          "default"
+                        ],
+                        [
+                          "enabled",
+                          true
+                        ],
+                        [
+                          "binding",
+                          "49d45e090164c7c5d04b49e307287eeeb31ee32f7dfca99e68121ad200f1c292"
+                        ]
+                      ]
+                    }
+                  ],
+                  [
+                    "Y_L Y_Rc",
+                    {
+                      "$dict": [
+                        [
+                          "profile",
+                          "coefficient-seeds-v1"
+                        ],
+                        [
+                          "role",
+                          "quadratic"
+                        ],
+                        [
+                          "units",
+                          "GeV"
+                        ],
+                        [
+                          "value",
+                          -600.0
+                        ],
+                        [
+                          "reason",
+                          "Reference mass 600 GeV in the declared Weyl-pair convention; actual masses are derived."
+                        ],
+                        [
+                          "origin",
+                          "default"
+                        ],
+                        [
+                          "enabled",
+                          true
+                        ],
+                        [
+                          "binding",
+                          "e937b567c8d106c27628765344c24b354e35ff9b4caa2a2aa177ea2b927d8395"
+                        ]
+                      ]
+                    }
+                  ],
+                  [
+                    "X Y_Rc uc",
+                    {
+                      "$dict": [
+                        [
+                          "profile",
+                          "coefficient-seeds-v1"
+                        ],
+                        [
+                          "role",
+                          "dimensionless_interaction"
+                        ],
+                        [
+                          "units",
+                          "dimensionless"
+                        ],
+                        [
+                          "value",
+                          0.01
+                        ],
+                        [
+                          "reason",
+                          "Small dimensionless interaction seed in the displayed real/Hermitian invariant basis."
+                        ],
+                        [
+                          "origin",
+                          "default"
+                        ],
+                        [
+                          "enabled",
+                          false
+                        ],
+                        [
+                          "binding",
+                          "458048ab2abe9d4166f118acb88df4be5aa7c5aa46081ebc4c917874e5d4fad9"
+                        ]
+                      ]
+                    }
+                  ],
+                  [
+                    "X dc† uc†",
+                    {
+                      "$dict": [
+                        [
+                          "profile",
+                          "coefficient-seeds-v1"
+                        ],
+                        [
+                          "role",
+                          "dimensionless_interaction"
+                        ],
+                        [
+                          "units",
+                          "dimensionless"
+                        ],
+                        [
+                          "value",
+                          0.01
+                        ],
+                        [
+                          "reason",
+                          "Small real seed for each independent complex flavour coupling in the stated order."
+                        ],
+                        [
+                          "origin",
+                          "default"
+                        ],
+                        [
+                          "enabled",
+                          false
+                        ],
+                        [
+                          "binding",
+                          "73c4889b51982c21baccaf9bc5001bebb03c4101fde5ae23c08a051f7f955c94"
+                        ]
+                      ]
+                    }
+                  ],
+                  [
+                    "X^2 X†^2",
+                    {
+                      "$dict": [
+                        [
+                          "profile",
+                          "coefficient-seeds-v1"
+                        ],
+                        [
+                          "role",
+                          "quartic"
+                        ],
+                        [
+                          "units",
+                          "dimensionless"
+                        ],
+                        [
+                          "value",
+                          [
+                            -0.01,
+                            -0.01
+                          ]
+                        ],
+                        [
+                          "reason",
+                          "Small Lagrangian quartic seed (L=-V); full boundedness/vacuum still requires resolution."
+                        ],
+                        [
+                          "origin",
+                          "default"
+                        ],
+                        [
+                          "enabled",
+                          false
+                        ],
+                        [
+                          "binding",
+                          "8ff9cba988b880adfc833618b76d0f75bff39da858687ca11e6040ebea744015"
+                        ]
+                      ]
+                    }
+                  ],
+                  [
+                    "D(Y_L) Y_L†",
+                    {
+                      "$dict": [
+                        [
+                          "profile",
+                          "coefficient-seeds-v1"
+                        ],
+                        [
+                          "role",
+                          "kinetic"
+                        ],
+                        [
+                          "units",
+                          "dimensionless"
+                        ],
+                        [
+                          "value",
+                          0.5
+                        ],
+                        [
+                          "reason",
+                          "Canonical Weyl kinetic norm, including the declared Hermitian conjugate."
+                        ],
+                        [
+                          "origin",
+                          "default"
+                        ],
+                        [
+                          "enabled",
+                          true
+                        ],
+                        [
+                          "binding",
+                          "f07ef0ed7ab9c160dde9093eea849765b3b9f3533515da9540ad412362ada75b"
+                        ]
+                      ]
+                    }
+                  ],
+                  [
+                    "D(Y_Rc) Y_Rc†",
+                    {
+                      "$dict": [
+                        [
+                          "profile",
+                          "coefficient-seeds-v1"
+                        ],
+                        [
+                          "role",
+                          "kinetic"
+                        ],
+                        [
+                          "units",
+                          "dimensionless"
+                        ],
+                        [
+                          "value",
+                          0.5
+                        ],
+                        [
+                          "reason",
+                          "Canonical Weyl kinetic norm, including the declared Hermitian conjugate."
+                        ],
+                        [
+                          "origin",
+                          "default"
+                        ],
+                        [
+                          "enabled",
+                          true
+                        ],
+                        [
+                          "binding",
+                          "4154b695d8378527fec67d6e35fb168e29d19ca4a69b8bb8c13bf8abb37d6567"
+                        ]
+                      ]
+                    }
+                  ],
+                  [
+                    "D(X) D(X†)",
+                    {
+                      "$dict": [
+                        [
+                          "profile",
+                          "coefficient-seeds-v1"
+                        ],
+                        [
+                          "role",
+                          "kinetic"
+                        ],
+                        [
+                          "units",
+                          "dimensionless"
+                        ],
+                        [
+                          "value",
+                          1.0
+                        ],
+                        [
+                          "reason",
+                          "Canonical scalar norm projected onto the displayed invariant basis."
+                        ],
+                        [
+                          "origin",
+                          "default"
+                        ],
+                        [
+                          "enabled",
+                          true
+                        ],
+                        [
+                          "binding",
+                          "0c4ab59c1e446a360fc45e6208be32b905e3fe04dab39dbc7cd12deacc905259"
+                        ]
+                      ]
+                    }
+                  ]
+                ]
+              }
+            ],
+            [
+              "unresolved",
+              {
+                "$dict": []
+              }
+            ]
+          ]
+        }
+      ],
+      [
+        "operator_reference",
+        "# Operator conventions and suggested values\n# This reference is managed with the generated model metadata.\n# Only literals and finite arithmetic are parsed; the model file is never executed.\n# Only canonical diagonal kinetic and mass terms start enabled. All interactions,\n# inter-particle/chiral mixing and holomorphic mass additions start disabled.\n# Suggestions are starting inputs, not fitted physics or a guarantee of export support.\n# The fixed SM vacuum assumes a 125 GeV unmixed Higgs and zero new scalar VEVs.\n# No potential minimization or global-stability test is performed.\n\n# O0001: X X†; operator dimension 2; coefficient units: GeV^2.\n# Normalization: Ordered native SU(3) tensor basis native-colour-networks-hermitian-v1; coefficients multiply the\n# displayed contractions. No implicit factorial unless stated.\n# Hermitian conjugation: self-conjugate field content; choose Hermitian combinations; coefficient is real.\n# Flavour/contraction entry order (1):\n# 1.\n# ((IndexDelta[Index[Sextet,c1],Index[Sextet,c2]]*X[c1]*X†[c2])+HC[IndexDelta[Index[Sextet,c1],Index[Sextet,c2]]*X[c1]*X†[c2]])/2\n# Limitations: No row-specific compiler limitation reported; full model validation remains required.\n# Suggested value: Reference mass 200 GeV before VEV shifts/mixing; actual masses are derived.\n\n# O0002: Y_L Y_Rc; operator dimension 3; coefficient units: GeV.\n# Normalization: Weyl-pair Dirac mass plus Hermitian conjugate; coefficient is -m before normalization. No\n# implicit factorial unless stated.\n# Hermitian conjugation: add Hermitian conjugate; coefficient is real or complex.\n# Flavour/contraction entry order (1):\n# 1. invariant 1\n# Limitations: No row-specific compiler limitation reported; full model validation remains required.\n# Suggested value: Reference mass 600 GeV in the declared Weyl-pair convention; actual masses are derived.\n\n# O0005: X Y_Rc uc; operator dimension 4; coefficient units: dimensionless.\n# Normalization: Native colour contractions, minimal covariant Proca dynamics, chiral fermion mass basis. No\n# implicit factorial unless stated.\n# Hermitian conjugation: add Hermitian conjugate; coefficient is real or complex.\n# Flavour/contraction entry order (1):\n# 1. ('X', 'Y_Rc', 'uc'): (('S36Gbar', (2, 0, 1)),); flavour ((1, 1, 1),)\n# Limitations: No row-specific compiler limitation reported; full model validation remains required.\n# Suggested value: Small dimensionless interaction seed in the displayed real/Hermitian invariant basis.\n\n# O0006: X dc† uc†; operator dimension 4; coefficient units: dimensionless.\n# Normalization: orthonormal sextet Clebsch; No implicit factorial; down generation first, up generation second.\n# QQ uses u d′ − d′ u with d′=CKM d. Add the Hermitian conjugate. No implicit factorial unless stated.\n# Hermitian conjugation: add Hermitian conjugate; coefficient is real or complex.\n# Flavour/contraction entry order (1):\n# 1. singlet_sextet_du[1,1]\n# Limitations: No row-specific compiler limitation reported; full model validation remains required.\n# Suggested value: Small real seed for each independent complex flavour coupling in the stated order.\n\n# O0007: X^2 X†^2; operator dimension 4; coefficient units: dimensionless.\n# Normalization: Ordered native SU(3) tensor basis native-colour-networks-hermitian-v1; coefficients multiply the\n# displayed contractions. No implicit factorial unless stated.\n# Hermitian conjugation: self-conjugate field content; choose Hermitian combinations; coefficient is real.\n# Flavour/contraction entry order (2):\n# 1.\n# ((IndexDelta[Index[Sextet,c1],Index[Sextet,c3]]*IndexDelta[Index[Sextet,c2],Index[Sextet,c4]]*X[c1]*X[c2]*X†[c3]*X†[c4])+HC[IndexDelta[Index[Sextet,c1],Index[Sextet,c3]]*IndexDelta[Index[Sextet,c2],Index[Sextet,c4]]*X[c1]*X[c2]*X†[c3]*X†[c4]])/2\n# 2.\n# ((T6[c5,c1,c3]*T6[c5,c2,c4]*X[c1]*X[c2]*X†[c3]*X†[c4])+HC[T6[c5,c1,c3]*T6[c5,c2,c4]*X[c1]*X[c2]*X†[c3]*X†[c4]])/2\n# Limitations: No row-specific compiler limitation reported; full model validation remains required.\n# Suggested value: Small Lagrangian quartic seed (L=-V); full boundedness/vacuum still requires resolution.\n\n# O0008: D(Y_L) Y_L†; operator dimension 4; coefficient units: dimensionless.\n# Normalization: Weyl covariant kinetic term including its Hermitian conjugate; canonical coefficient is 1/2. No\n# implicit factorial unless stated.\n# Hermitian conjugation: add Hermitian conjugate; coefficient is real or complex.\n# Flavour/contraction entry order (1):\n# 1. invariant 1\n# Limitations: Local contractions before IBP/Bianchi/EOM; derivative rows can be redundant or total derivatives.\n# Suggested value: Canonical Weyl kinetic norm, including the declared Hermitian conjugate.\n\n# O0009: D(Y_Rc) Y_Rc†; operator dimension 4; coefficient units: dimensionless.\n# Normalization: Weyl covariant kinetic term including its Hermitian conjugate; canonical coefficient is 1/2. No\n# implicit factorial unless stated.\n# Hermitian conjugation: add Hermitian conjugate; coefficient is real or complex.\n# Flavour/contraction entry order (1):\n# 1. invariant 1\n# Limitations: Local contractions before IBP/Bianchi/EOM; derivative rows can be redundant or total derivatives.\n# Suggested value: Canonical Weyl kinetic norm, including the declared Hermitian conjugate.\n\n# O0010: D(X) D(X†); operator dimension 4; coefficient units: dimensionless.\n# Normalization: Native-colour covariant bilinear; diagonal norm coefficients are 1 for complex and 1/2 for real\n# scalars. Off-diagonal and holomorphic terms contribute to the full kinetic matrix, including the stated\n# Hermitian conjugate. No implicit factorial unless stated.\n# Hermitian conjugation: self-conjugate field content; choose Hermitian combinations; coefficient is real.\n# Flavour/contraction entry order (1):\n# 1. invariant 1\n# Limitations: Local contractions before IBP/Bianchi/EOM; derivative rows can be redundant or total derivatives.\n# Suggested value: Canonical scalar norm projected onto the displayed invariant basis.\n\n"
+      ]
+    ]
+  },
+  "schema": "madgraph-step-model-metadata-v1",
+  "sha256": "2d8efe35b127d37310c6c91be10c9ea9577aea5def36d74b5a9c44d16bfab25f"
+}

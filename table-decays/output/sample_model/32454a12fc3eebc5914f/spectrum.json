@@ -1,0 +1,63 @@
+{
+  "masses": {
+    "H": 125.0,
+    "X": 400.0,
+    "Y": 1000.0
+  },
+  "normalization": {},
+  "scalar_basis": null,
+  "scalar_maps": {
+    "X": {
+      "(0, False)": {
+        "imag": 0.0,
+        "real": 1.0
+      }
+    },
+    "X†": {
+      "(0, True)": {
+        "imag": 0.0,
+        "real": 1.0
+      }
+    },
+    "Y": {
+      "(1, False)": {
+        "imag": 0.0,
+        "real": 1.0
+      }
+    },
+    "Y†": {
+      "(1, True)": {
+        "imag": 0.0,
+        "real": 1.0
+      }
+    }
+  },
+  "scalar_states": [
+    {
+      "charge": "-1/3",
+      "label": "X",
+      "mass": 400.0,
+      "name": "x",
+      "real": false,
+      "rep": 3,
+      "source": "X"
+    },
+    {
+      "charge": "-2/3",
+      "label": "Y",
+      "mass": 1000.0,
+      "name": "y",
+      "real": false,
+      "rep": 6,
+      "source": "Y"
+    }
+  ],
+  "scalar_transformation": [
+    [{"imag":0.0,"real":1.0},{"imag":0.0,"real":0.0}],
+    [{"imag":0.0,"real":0.0},{"imag":0.0,"real":1.0}]
+  ],
+  "scalar_vector_shift": null,
+  "vector_maps": {},
+  "vector_states": [],
+  "vector_transformation": []
+}

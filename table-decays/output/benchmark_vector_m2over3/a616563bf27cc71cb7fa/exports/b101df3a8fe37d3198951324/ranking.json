@@ -1,0 +1,59 @@
+{
+  "calculation_limits": {
+    "discovery_incomplete_production_ids": [],
+    "hadronic_vetoed_probability": {
+      "C0001": 0.0,
+      "C0002": 0.0,
+      "C0003": 0.0,
+      "C0004": 0.0,
+      "C0005": 0.0,
+      "C0006": 0.0
+    },
+    "history_policy": "table-hadronic-terminal-top-v1",
+    "incomplete": false,
+    "max_depth": 12,
+    "max_width_mass_ratio": 0.01,
+    "min_probability": 0.0,
+    "threshold_widths": 5.0
+  },
+  "coverage": {
+    "C0001": 1.0,
+    "C0002": 1.0,
+    "C0003": 1.0,
+    "C0004": 1.0,
+    "C0005": 1.0,
+    "C0006": 1.0
+  },
+  "notices": [
+    "Tree-level narrow-width approximation; no decay-product acceptance or detector efficiency.",
+    "Loop-induced production and decay channels are excluded, including gluon fusion and Higgs loop decays in the renormalizable SM template.",
+    "MC errors propagate production integration only; width, scale, PDF and approximation errors are not included.",
+    "Different production channels and intermediate histories can overlap or interfere; rows are not an inclusive total.",
+    "Coverage measures supplied decay-table probabilities, not unknown loop modes or the total physical branching fraction beyond the width approximation.",
+    "Hadronic histories end in quarks, antiquarks and gluons. Tops and antitops are final particles; their decay branching fractions are excluded. W/Z bosons decay through their hadronic modes. Every Higgs, photon or lepton branch is omitted. Saved BRs retain their inclusive denominators. Omitted probability includes the hadronic veto, positive probability cutoffs and unknown decay-table tails.",
+    "Equal dynamical_scale_choice integers do not ensure equal numerical renormalization or factorization scales: production uses external parents while a decay chain uses their external daughters. This can change PDFs and running couplings independently of the resonance window.",
+    "Explicit decay-chain comparisons can differ through scale choices, finite resonance windows, off-shell kinematics, cuts, spin correlations or interference within retained diagrams, and numerical uncertainty; a discrepancy is not solely a resonance-window effect.",
+    "Tree-level MadWidth through 2-body decays; 1% adaptive target. Reported modes require BR ≥ 1e-08, without renormalizing their BRs or total widths. Unknown adaptive/body tails remain; total-width accuracy is not guaranteed.",
+    "x > d~ u~: retained perturbative partial width 0.0803732 GeV below the QCD scale; hadronization may matter.",
+    "ybar > xbar xbar: retained perturbative partial width 0.0143239 GeV below the QCD scale; hadronization may matter.",
+    "Hadronic branching fractions use inclusive calculated total widths. Omitted probability includes vetoed modes and allowed modes below min_br. The width card retains both.",
+    "Adaptive precision and the maximum body multiplicity can leave uncomputed contributions. Their probability is unknown; reported BRs use the computed total, not a guaranteed physical total."
+  ],
+  "omitted_probability": {
+    "C0001": 0.0,
+    "C0002": 0.0,
+    "C0003": 0.0,
+    "C0004": 0.0,
+    "C0005": 0.0,
+    "C0006": 0.0
+  },
+  "rows": [
+    {"branching_ratio":1.0,"error_pb":0.072779,"final_pdgs":[1,2],"final_state":"d u","flags":[],"history":"xbar → (d u)","history_id":"H12455c75e55f162d8d79d01ea3c930d24256048cce89223371be160ac227ce25","history_key":[[-9500001,[[1,[]],[2,[]]]]],"history_ref":[3],"production_cross_section_pb":21.95,"production_error_pb":0.072779,"production_final_pdgs":[-9500001],"production_id":"C0001","production_process":"p p > xbar","rate_pb":21.95,"rate_status":"computed","render_truncated":false},
+    {"branching_ratio":1.0,"error_pb":0.012564,"final_pdgs":[-2,-1],"final_state":"u~ d~","flags":[],"history":"x → (u~ d~)","history_id":"H0d8ab18c6d0e6af75f3c92ec423aeba5b4e767263a404e70adbc4b71b7996f33","history_key":[[9500001,[[-2,[]],[-1,[]]]]],"history_ref":[6],"production_cross_section_pb":2.8278,"production_error_pb":0.012564,"production_final_pdgs":[9500001],"production_id":"C0002","production_process":"p p > x","rate_pb":2.8278,"rate_status":"computed","render_truncated":false},
+    {"branching_ratio":1.0,"error_pb":0.0058382611635237475,"final_pdgs":[-2,-1,1,2],"final_state":"u~ d~ d u","flags":[],"history":"xbar → (d u); x → (u~ d~)","history_id":"H781e04bcf1712b49d3422bc5241cfc0dc3cc00b5c1a9a38de9dd3be2b0b5eeef","history_key":[[-9500001,[[1,[]],[2,[]]]],[9500001,[[-2,[]],[-1,[]]]]],"history_ref":[6,3],"production_cross_section_pb":1.423839667151,"production_error_pb":0.0058382611635237475,"production_final_pdgs":[-9500001,9500001],"production_id":"C0005","production_process":"p p > xbar x","rate_pb":1.423839667151,"rate_status":"computed","render_truncated":false},
+    {"branching_ratio":1.0,"error_pb":0.0002547015841870072,"final_pdgs":[-2,-2,-1,-1,1,1,2,2],"final_state":"u~ u~ d~ d~ d d u u","flags":[],"history":"y → (x → (u~ d~) x → (u~ d~)); ybar → (xbar → (d u) xbar → (d u))","history_id":"H7fb85a65841941548372245a712bbcd898b084662ae3dab94aa405fd2a921eb9","history_key":[[-9500002,[[9500001,[[-2,[]],[-1,[]]]],[9500001,[[-2,[]],[-1,[]]]]]],[9500002,[[-9500001,[[1,[]],[2,[]]]],[-9500001,[[1,[]],[2,[]]]]]]],"history_ref":[8,7],"production_cross_section_pb":0.044376429199000006,"production_error_pb":0.0002547015841870072,"production_final_pdgs":[-9500002,9500002],"production_id":"C0004","production_process":"p p > y ybar","rate_pb":0.044376429199000006,"rate_status":"computed","render_truncated":false},
+    {"branching_ratio":1.0,"error_pb":1.9401e-07,"final_pdgs":[-2,-1,1,1,2,2],"final_state":"u~ d~ d d u u","flags":[],"history":"x → (u~ d~); ybar → (xbar → (d u) xbar → (d u))","history_id":"H04a20fbc3785e9c5a5900c6b2d1c38204e49f1daaffbd5611171789500becb96","history_key":[[9500001,[[-2,[]],[-1,[]]]],[9500002,[[-9500001,[[1,[]],[2,[]]]],[-9500001,[[1,[]],[2,[]]]]]]],"history_ref":[8,6],"production_cross_section_pb":3.101e-05,"production_error_pb":1.9401e-07,"production_final_pdgs":[9500001,9500002],"production_id":"C0006","production_process":"p p > x ybar","rate_pb":3.101e-05,"rate_status":"computed","render_truncated":false},
+    {"branching_ratio":1.0,"error_pb":1.9115e-09,"final_pdgs":[-2,-2,-1,-1,1,2],"final_state":"u~ u~ d~ d~ d u","flags":[],"history":"y → (x → (u~ d~) x → (u~ d~)); xbar → (d u)","history_id":"Ha26e7f967b6fef2b27352c03b72dca180d43a0286df57bf5e951fd0f840410db","history_key":[[-9500002,[[9500001,[[-2,[]],[-1,[]]]],[9500001,[[-2,[]],[-1,[]]]]]],[-9500001,[[1,[]],[2,[]]]]],"history_ref":[7,3],"production_cross_section_pb":2.8667e-07,"production_error_pb":1.9115e-09,"production_final_pdgs":[-9500002,-9500001],"production_id":"C0003","production_process":"p p > y xbar","rate_pb":2.8667e-07,"rate_status":"computed","render_truncated":false}
+  ],
+  "uncomputed_production_ids": []
+}

@@ -1,0 +1,59 @@
+{
+  "coefficients": {
+    "O0001": -159936.0,
+    "O0002": 1000000.0,
+    "O0003": 10.0,
+    "O0004": -10.0,
+    "O0010": [
+      0.01,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "O0012": [
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "O0017": 1.0,
+    "O0018": [
+      -1.0,
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "compiler_limits": {},
+  "first_generation_quarks": true,
+  "higgs_mass": 125.0,
+  "model_name": "benchmark_vector_1over3",
+  "model_signature": "operator-inputs-v1:dee908812d878fbf05fe5573ad5873b7d59be4b90f291a77d029e706c98beb20",
+  "sm_inputs": {
+    "Gf": 1.16637e-05,
+    "MZ": 91.1876,
+    "aEWM1": 127.9,
+    "cabi": 0.0
+  },
+  "sm_scheme": "fixed_sm",
+  "stable_particles": [],
+  "vector_specifications": {
+    "Y": {
+      "kind": "proca"
+    }
+  },
+  "vevs": {
+    "X": 0.0
+  },
+  "widths": {
+    "X": 0.0,
+    "Y": 0.0
+  }
+}

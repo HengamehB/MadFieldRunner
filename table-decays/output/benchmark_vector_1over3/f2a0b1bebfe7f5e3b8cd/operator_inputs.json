@@ -1,0 +1,65 @@
+{
+  "decay_operators": {
+    "D(X) Y": {
+      "coefficient": 10.0,
+      "enabled": true
+    },
+    "D(Y) X": {
+      "coefficient": -10.0,
+      "enabled": true
+    },
+    "Q^2 X": {
+      "coefficient": 0.01,
+      "enabled": true
+    },
+    "X dc† uc†": {
+      "coefficient": 0.1,
+      "enabled": true
+    }
+  },
+  "interpretation": "Only enabled entries enter the selected Lagrangian and numerical physics.",
+  "operators": {
+    "D(X) D(X†)": {
+      "coefficient": 1.0,
+      "enabled": true
+    },
+    "D(Y) D(Y†)": {
+      "coefficient": [
+        -1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "enabled": true
+    },
+    "G+ Y Y†": {
+      "coefficient": 0.01,
+      "enabled": false
+    },
+    "X X†": {
+      "coefficient": -159936.0,
+      "enabled": true
+    },
+    "X X† Y Y†": {
+      "coefficient": null,
+      "enabled": false
+    },
+    "X^2 X†^2": {
+      "coefficient": -0.01,
+      "enabled": false
+    },
+    "X^2 Y^2": {
+      "coefficient": null,
+      "enabled": false
+    },
+    "Y Y†": {
+      "coefficient": 1000000.0,
+      "enabled": true
+    },
+    "Y^2 Y†^2": {
+      "coefficient": null,
+      "enabled": false
+    }
+  },
+  "schema": "operator-input-state-v1"
+}

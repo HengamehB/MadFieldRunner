@@ -1,0 +1,58 @@
+# Table-Decays: hadronic two-body decays of weak singlets, with X lighter than Y.
+# The charges and operator basis are prepared. Choose your decay operators and coefficients.
+# To calculate rates, run ./run.sh run input/catalogue/X_8_vector_0__Y_3bar_fermion_1over3_model.txt
+
+X = {'spin': 'vector', 'su2': 1, 'su3': '8', 'hypercharge': '0', 'boson_kind': 'complex'}
+Y = {'spin': 'fermion', 'su2': 1, 'su3': '3bar', 'hypercharge': '1/3', 'fermion_kind': 'dirac'}
+sm_generations = 3
+compiler_limits = {}
+
+# Available hypercharges (X, Y)
+# ('0', '1/3')   X → d d~, u u~    Y → X d~, X~ d~
+# End hypercharge choices
+selected_hypercharge = ('0', '1/3')
+
+# Begin selected operator basis
+operators = {
+    'X X†': {'enabled': True, 'coefficient': 40000.0},  # GeV^2
+    'X^2': {'enabled': False, 'coefficient': 40000.0},  # GeV^2
+    'Y_L Y_Rc': {'enabled': True, 'coefficient': -600.0},  # GeV
+    'G+ X X†': {'enabled': False, 'coefficient': [0.01, 0.01]},  # dimensionless
+    'G+ X^2': {'enabled': False, 'coefficient': 0.01},  # dimensionless
+    'G+ X†^2': {'enabled': False, 'coefficient': 0.01},  # dimensionless
+    'X X†^3': {'enabled': False, 'coefficient': None},  # dimensionless; compiler limitation: see inputs
+    'X Y_L Y_L†': {'enabled': False, 'coefficient': 0.01},  # dimensionless
+    'X Y_Rc Y_Rc†': {'enabled': False, 'coefficient': 0.01},  # dimensionless
+    'X^2 X†^2': {'enabled': False, 'coefficient': None},  # dimensionless; compiler limitation: see inputs
+    'X^4': {'enabled': False, 'coefficient': None},  # dimensionless; compiler limitation: see inputs
+    'D(X) X X†': {'enabled': False, 'coefficient': [0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01]},  # dimensionless
+    'D(X) X^2': {'enabled': False, 'coefficient': [0.01, 0.01, 0.01, 0.01]},  # dimensionless
+    'D(X) X†^2': {'enabled': False, 'coefficient': [0.01, 0.01, 0.01, 0.01]},  # dimensionless
+    'D(Y_L) Y_L†': {'enabled': True, 'coefficient': 0.5},  # dimensionless
+    'D(Y_Rc) Y_Rc†': {'enabled': True, 'coefficient': 0.5},  # dimensionless
+    'D(X) D(X†)': {'enabled': True, 'coefficient': [-1.0, 0.0, 1.0, 0.0]},  # dimensionless
+    'D(X)^2': {'enabled': False, 'coefficient': [-1.0, 0.0, 1.0, 0.0]},  # dimensionless
+}
+decay_operators = {
+    'Q Q† X': {'enabled': False, 'coefficient': 0.01},  # dimensionless; first-generation quarks; X → d d~, u u~
+    'X Y_L dc†': {'enabled': False, 'coefficient': 0.01},  # dimensionless; first-generation quarks; Y → X~ d~
+    'X Y_L† dc': {'enabled': False, 'coefficient': 0.01},  # dimensionless; first-generation quarks; Y → X d~
+    'X dc dc†': {'enabled': False, 'coefficient': 0.01},  # dimensionless; first-generation quarks; X → d d~
+    'X uc uc†': {'enabled': False, 'coefficient': 0.01},  # dimensionless; first-generation quarks; X → u u~
+    'D(X) G+': {'enabled': False, 'coefficient': 0.01},  # dimensionless; X → d d~ (via parity-even gluon kinetic mixing), u u~ (via parity-even gluon kinetic mixing)
+    'D(X) G-': {'enabled': False, 'coefficient': 0.01},  # dimensionless; X → d d~ (via parity-even gluon kinetic mixing), u u~ (via parity-even gluon kinetic mixing)
+}
+# End selected operator basis
+
+model_name = 'X_8_vector_0__Y_3bar_fermion_1over3_model'
+sm_inputs = {'Gf': 1.16637e-05, 'MZ': 91.1876, 'aEWM1': 127.9, 'cabi': 0.0}
+stable_particles = []
+prompt_ctau_max_mm = None  # Optional upper bound on X proper decay length.
+# Massive matter vector; minimal covariant kinetic term, no extra magnetic interaction by default.
+vector_specifications = {'X': {'kind': 'proca'}}
+
+collider = {'energy_tev': 13.6, 'max_final': 2, 'new_particles_only': True}
+decays = {'max_body': 2, 'precision': 0.01, 'min_br': 1e-8}
+output = '../../output'
+
+_metadata = '.model_metadata/995f9ec1b36086831e667c589ff422adc2b8dea54f7669db5909cab9a2e1a220.json'

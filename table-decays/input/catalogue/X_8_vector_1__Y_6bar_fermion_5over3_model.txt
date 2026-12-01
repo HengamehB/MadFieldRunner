@@ -1,0 +1,42 @@
+# Table-Decays: hadronic two-body decays of weak singlets, with X lighter than Y.
+# The charges and operator basis are prepared. Choose your decay operators and coefficients.
+# To calculate rates, run ./run.sh run input/catalogue/X_8_vector_1__Y_6bar_fermion_5over3_model.txt
+
+X = {'spin': 'vector', 'su2': 1, 'su3': '8', 'hypercharge': '1', 'boson_kind': 'complex'}
+Y = {'spin': 'fermion', 'su2': 1, 'su3': '6bar', 'hypercharge': '5/3', 'fermion_kind': 'dirac'}
+sm_generations = 3
+compiler_limits = {}
+
+# Available hypercharges (X, Y)
+# ('1', '5/3')   X → d~ u    Y → X u
+# End hypercharge choices
+selected_hypercharge = ('1', '5/3')
+
+# Begin selected operator basis
+operators = {
+    'X X†': {'enabled': True, 'coefficient': 40000.0},  # GeV^2
+    'Y_L Y_Rc': {'enabled': True, 'coefficient': -600.0},  # GeV
+    'G+ X X†': {'enabled': False, 'coefficient': [0.01, 0.01]},  # dimensionless
+    'X^2 X†^2': {'enabled': False, 'coefficient': None},  # dimensionless; compiler limitation: see inputs
+    'D(Y_L) Y_L†': {'enabled': True, 'coefficient': 0.5},  # dimensionless
+    'D(Y_Rc) Y_Rc†': {'enabled': True, 'coefficient': 0.5},  # dimensionless
+    'D(X) D(X†)': {'enabled': True, 'coefficient': [-1.0, 0.0, 1.0, 0.0]},  # dimensionless
+}
+decay_operators = {
+    'X Y_Rc uc†': {'enabled': False, 'coefficient': 0.01},  # dimensionless; first-generation quarks; Y → X u
+    'X dc† uc': {'enabled': False, 'coefficient': 0.01},  # dimensionless; first-generation quarks; X → d~ u
+}
+# End selected operator basis
+
+model_name = 'X_8_vector_1__Y_6bar_fermion_5over3_model'
+sm_inputs = {'Gf': 1.16637e-05, 'MZ': 91.1876, 'aEWM1': 127.9, 'cabi': 0.0}
+stable_particles = []
+prompt_ctau_max_mm = None  # Optional upper bound on X proper decay length.
+# Massive matter vector; minimal covariant kinetic term, no extra magnetic interaction by default.
+vector_specifications = {'X': {'kind': 'proca'}}
+
+collider = {'energy_tev': 13.6, 'max_final': 2, 'new_particles_only': True}
+decays = {'max_body': 2, 'precision': 0.01, 'min_br': 1e-8}
+output = '../../output'
+
+_metadata = '.model_metadata/603addb176ec44f636258b3dfaaddb8f994e83fa904b666a9ac7a9644a44c900.json'

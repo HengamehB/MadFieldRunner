@@ -1,0 +1,25 @@
+{
+  "nodes": [
+    {"branching_ratio":1.0,"children":[],"final_counts":[[1,1]],"flags":[],"key":"3b42d8202c01be60bcf90d261fa59c3eb473119558c0545e4fb85700a53b51da","node_id":1,"pdg":1},
+    {"branching_ratio":1.0,"children":[],"final_counts":[[2,1]],"flags":[],"key":"9d12e57138a1b38b14208aefd3aa9198c2630541daa069fe99724aa194558f60","node_id":2,"pdg":2},
+    {"branching_ratio":1.0,"children":[1,2],"final_counts":[[1,1],[2,1]],"flags":[],"key":"9deaafbd66bdd5c910aa4e4ce0bb7a2794cbf16bce67817dd203432d5a9201cf","node_id":3,"pdg":-9500001},
+    {"branching_ratio":1.0,"children":[],"final_counts":[[-2,1]],"flags":[],"key":"ba9ee1c015241b1fbf43a76cf59cdbe649cf0531a5652a16c78fa93d4e94cd1a","node_id":4,"pdg":-2},
+    {"branching_ratio":1.0,"children":[],"final_counts":[[-1,1]],"flags":[],"key":"8dbbeb14b36f121cae84d909a6f44db56769651b2111c1e1db38f79e205d6efb","node_id":5,"pdg":-1},
+    {"branching_ratio":1.0,"children":[5,4],"final_counts":[[-2,1],[-1,1]],"flags":[],"key":"7ddcfa645d77cc706a43aec4cce63866680cf4342a197c3dcffbf62427e7a23e","node_id":6,"pdg":9500001},
+    {"branching_ratio":1.0,"children":[6,6],"final_counts":[[-2,2],[-1,2]],"flags":[],"key":"882b4102c30ab3a936f25ace9b2f3193d5923b9dae1f54ef01d20fdb183c214e","node_id":7,"pdg":-9500002},
+    {"branching_ratio":1.0,"children":[3,3],"final_counts":[[1,2],[2,2]],"flags":[],"key":"1536a047abadfd9d666dcd506313940e29e5037a43ac6641feb328d200eab069","node_id":8,"pdg":9500002}
+  ],
+  "source": {
+    "file_stat": {
+      "ctime_ns": 1796111385700391054,
+      "mtime_ns": 1796111385700391054,
+      "size_bytes": 57344
+    },
+    "fingerprint": "d9378ce24e62fdd5b3664a21d379951ebe2b8be60def89ed4a46dc9611606a20",
+    "path": "histories/ade387cb83218515bde4/histories.sqlite",
+    "path_base": "run",
+    "revision": 28,
+    "schema": "table-hadronic-history-store-v4",
+    "sha256": "dc33f9532afc980515254eebfa5db6dbfd47eaff9c56d0635f24f04f91d15ef0"
+  }
+}

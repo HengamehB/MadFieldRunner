@@ -1,0 +1,27 @@
+{
+  "nodes": [
+    {"branching_ratio":1.0,"children":[],"final_counts":[[1,1]],"flags":[],"key":"3b42d8202c01be60bcf90d261fa59c3eb473119558c0545e4fb85700a53b51da","node_id":1,"pdg":1},
+    {"branching_ratio":1.0,"children":[],"final_counts":[[2,1]],"flags":[],"key":"9d12e57138a1b38b14208aefd3aa9198c2630541daa069fe99724aa194558f60","node_id":2,"pdg":2},
+    {"branching_ratio":1.0,"children":[1,2],"final_counts":[[1,1],[2,1]],"flags":[],"key":"9deaafbd66bdd5c910aa4e4ce0bb7a2794cbf16bce67817dd203432d5a9201cf","node_id":3,"pdg":-9500001},
+    {"branching_ratio":1.0,"children":[],"final_counts":[[-1,1]],"flags":[],"key":"8dbbeb14b36f121cae84d909a6f44db56769651b2111c1e1db38f79e205d6efb","node_id":4,"pdg":-1},
+    {"branching_ratio":0.9056603,"children":[3,3],"final_counts":[[1,2],[2,2]],"flags":[],"key":"38c66ada5651acaa88bd3b0033c1274795375888412187348f32c16724dc1349","node_id":5,"pdg":-9500002},
+    {"branching_ratio":0.09433973,"children":[4,4],"final_counts":[[-1,2]],"flags":[],"key":"7c223137854494a8651722528732a9655ef08700bdb9e7fcae8e9ea08e1cb4ca","node_id":6,"pdg":-9500002},
+    {"branching_ratio":1.0,"children":[],"final_counts":[[-2,1]],"flags":[],"key":"ba9ee1c015241b1fbf43a76cf59cdbe649cf0531a5652a16c78fa93d4e94cd1a","node_id":7,"pdg":-2},
+    {"branching_ratio":1.0,"children":[4,7],"final_counts":[[-2,1],[-1,1]],"flags":[],"key":"7ddcfa645d77cc706a43aec4cce63866680cf4342a197c3dcffbf62427e7a23e","node_id":8,"pdg":9500001},
+    {"branching_ratio":0.09433973,"children":[1,1],"final_counts":[[1,2]],"flags":[],"key":"a81e85657c823d46fd0af3558f896275ea51c3b19d775ee78c83b4e04438be0e","node_id":9,"pdg":9500002},
+    {"branching_ratio":0.9056603,"children":[8,8],"final_counts":[[-2,2],[-1,2]],"flags":[],"key":"57607d12bb83e149c31974763963382672cdbb66271503e15a3a4250daf19b5f","node_id":10,"pdg":9500002}
+  ],
+  "source": {
+    "file_stat": {
+      "ctime_ns": 1796082945982227648,
+      "mtime_ns": 1796082945982227648,
+      "size_bytes": 57344
+    },
+    "fingerprint": "13114be587a9115bf1b7c05c38366273534f192fdedd333a1491a33c2ed840fe",
+    "path": "histories/dffaead7833c5c057cdd/histories.sqlite",
+    "path_base": "run",
+    "revision": 49,
+    "schema": "table-hadronic-history-store-v4",
+    "sha256": "4625c155ea173df5e18745bafccf264444f728c9b421ad75723188601fc817af"
+  }
+}

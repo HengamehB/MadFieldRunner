@@ -1,0 +1,79 @@
+# Table-Decays: hadronic two-body decays of weak singlets, with X lighter than Y.
+# The charges and operator basis are prepared. Choose your decay operators and coefficients.
+# To calculate rates, run ./run.sh run input/catalogue/X_8_scalar_0__Y_8_vector_0_model.txt
+
+X = {'spin': 'scalar', 'su2': 1, 'su3': '8', 'hypercharge': '0', 'boson_kind': 'complex'}
+Y = {'spin': 'vector', 'su2': 1, 'su3': '8', 'hypercharge': '0', 'boson_kind': 'complex'}
+sm_generations = 3
+compiler_limits = {}
+
+# Available hypercharges (X, Y)
+# ('0', '0')   X → d d~, u u~    Y → X X, X X~, X g, X~ X~, X~ g
+# End hypercharge choices
+selected_hypercharge = ('0', '0')
+
+# Begin selected operator basis
+operators = {
+    'X X†': {'enabled': True, 'coefficient': -40000.0},  # GeV^2
+    'X^2': {'enabled': False, 'coefficient': None},  # GeV^2
+    'Y Y†': {'enabled': True, 'coefficient': 360000.0},  # GeV^2
+    'Y^2': {'enabled': False, 'coefficient': 360000.0},  # GeV^2
+    'X X†^2': {'enabled': False, 'coefficient': 0.0},  # GeV
+    'X Y Y†': {'enabled': False, 'coefficient': [0.0, 0.0]},  # GeV
+    'X Y^2': {'enabled': False, 'coefficient': 0.0},  # GeV
+    'X Y†^2': {'enabled': False, 'coefficient': 0.0},  # GeV
+    'X^3': {'enabled': False, 'coefficient': 0.0},  # GeV
+    'G+ Y Y†': {'enabled': False, 'coefficient': [0.01, 0.01]},  # dimensionless
+    'G+ Y^2': {'enabled': False, 'coefficient': 0.01},  # dimensionless
+    'G+ Y†^2': {'enabled': False, 'coefficient': 0.01},  # dimensionless
+    'X X† Y Y†': {'enabled': False, 'coefficient': None},  # dimensionless; compiler limitation: see inputs
+    'X X† Y^2': {'enabled': False, 'coefficient': None},  # dimensionless; compiler limitation: see inputs
+    'X X†^3': {'enabled': False, 'coefficient': -0.01},  # dimensionless
+    'X^2 X†^2': {'enabled': False, 'coefficient': [-0.01, -0.01, -0.01]},  # dimensionless
+    'X^2 Y Y†': {'enabled': False, 'coefficient': None},  # dimensionless; compiler limitation: see inputs
+    'X^2 Y^2': {'enabled': False, 'coefficient': None},  # dimensionless; compiler limitation: see inputs
+    'X^2 Y†^2': {'enabled': False, 'coefficient': None},  # dimensionless; compiler limitation: see inputs
+    'X^4': {'enabled': False, 'coefficient': -0.01},  # dimensionless
+    'Y Y†^3': {'enabled': False, 'coefficient': None},  # dimensionless; compiler limitation: see inputs
+    'Y^2 Y†^2': {'enabled': False, 'coefficient': None},  # dimensionless; compiler limitation: see inputs
+    'Y^4': {'enabled': False, 'coefficient': None},  # dimensionless; compiler limitation: see inputs
+    'D(Y) X X†': {'enabled': False, 'coefficient': [0.01, 0.01]},  # dimensionless
+    'D(Y) X^2': {'enabled': False, 'coefficient': 0.01},  # dimensionless
+    'D(Y) X†^2': {'enabled': False, 'coefficient': 0.01},  # dimensionless
+    'D(Y) Y Y†': {'enabled': False, 'coefficient': [0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01]},  # dimensionless
+    'D(Y) Y^2': {'enabled': False, 'coefficient': [0.01, 0.01, 0.01, 0.01]},  # dimensionless
+    'D(Y) Y†^2': {'enabled': False, 'coefficient': [0.01, 0.01, 0.01, 0.01]},  # dimensionless
+    'D(X) D(X†)': {'enabled': True, 'coefficient': 1.0},  # dimensionless
+    'D(X)^2': {'enabled': False, 'coefficient': None},  # dimensionless
+    'D(Y) D(Y†)': {'enabled': True, 'coefficient': [-1.0, 0.0, 1.0, 0.0]},  # dimensionless
+    'D(Y)^2': {'enabled': False, 'coefficient': [-1.0, 0.0, 1.0, 0.0]},  # dimensionless
+}
+decay_operators = {
+    'D(X) Y': {'enabled': False, 'coefficient': 0.0},  # GeV; X → d d~ (via Q Q† Y and SM masses), d d~ (via Y dc dc† and SM masses), u u~ (via Q Q† Y and SM masses), u u~ (via Y uc uc† and SM masses); Y → X~ g (via scalar–vector derivative mixing)
+    'D(X) Y†': {'enabled': False, 'coefficient': 0.0},  # GeV; X → d d~ (via Q Q† Y and SM masses), d d~ (via Y dc dc† and SM masses), u u~ (via Q Q† Y and SM masses), u u~ (via Y uc uc† and SM masses); Y → X g (via scalar–vector derivative mixing)
+    'D(Y) X': {'enabled': False, 'coefficient': 0.0},  # GeV; X → d d~ (via Q Q† Y and SM masses), d d~ (via Y dc dc† and SM masses), u u~ (via Q Q† Y and SM masses), u u~ (via Y uc uc† and SM masses); Y → X~ g (via scalar–vector derivative mixing)
+    'D(Y) X†': {'enabled': False, 'coefficient': 0.0},  # GeV; X → d d~ (via Q Q† Y and SM masses), d d~ (via Y dc dc† and SM masses), u u~ (via Q Q† Y and SM masses), u u~ (via Y uc uc† and SM masses); Y → X g (via scalar–vector derivative mixing)
+    'Q Q† Y': {'enabled': False, 'coefficient': 0.01},  # dimensionless; first-generation quarks; X → d d~ (via D(X) Y and SM masses), d d~ (via D(X) Y† and SM masses), d d~ (via D(Y) X and SM masses), d d~ (via D(Y) X† and SM masses), u u~ (via D(X) Y and SM masses), u u~ (via D(X) Y† and SM masses), u u~ (via D(Y) X and SM masses), u u~ (via D(Y) X† and SM masses); Y → d d~, u u~
+    'Y dc dc†': {'enabled': False, 'coefficient': 0.01},  # dimensionless; first-generation quarks; X → d d~ (via D(X) Y and SM masses), d d~ (via D(X) Y† and SM masses), d d~ (via D(Y) X and SM masses), d d~ (via D(Y) X† and SM masses); Y → d d~
+    'Y uc uc†': {'enabled': False, 'coefficient': 0.01},  # dimensionless; first-generation quarks; X → u u~ (via D(X) Y and SM masses), u u~ (via D(X) Y† and SM masses), u u~ (via D(Y) X and SM masses), u u~ (via D(Y) X† and SM masses); Y → u u~
+    'D(X) X Y': {'enabled': False, 'coefficient': [0.01, 0.01]},  # dimensionless; Y → X~ X~
+    'D(X) X Y†': {'enabled': False, 'coefficient': [0.01, 0.01]},  # dimensionless; Y → X X
+    'D(X) X† Y': {'enabled': False, 'coefficient': [0.01, 0.01]},  # dimensionless; Y → X X~
+    'D(X) X† Y†': {'enabled': False, 'coefficient': [0.01, 0.01]},  # dimensionless; Y → X X~
+    'D(Y) G+': {'enabled': False, 'coefficient': 0.01},  # dimensionless; Y → X X~ (via parity-even gluon kinetic mixing); Y → d d~ (via parity-even gluon kinetic mixing), u u~ (via parity-even gluon kinetic mixing)
+    'D(Y) G-': {'enabled': False, 'coefficient': 0.01},  # dimensionless; Y → X X~ (via parity-even gluon kinetic mixing); Y → d d~ (via parity-even gluon kinetic mixing), u u~ (via parity-even gluon kinetic mixing)
+}
+# End selected operator basis
+
+model_name = 'X_8_scalar_0__Y_8_vector_0_model'
+sm_inputs = {'Gf': 1.16637e-05, 'MZ': 91.1876, 'aEWM1': 127.9, 'cabi': 0.0}
+stable_particles = []
+prompt_ctau_max_mm = None  # Optional upper bound on X proper decay length.
+# Massive matter vector; minimal covariant kinetic term, no extra magnetic interaction by default.
+vector_specifications = {'Y': {'kind': 'proca'}}
+
+collider = {'energy_tev': 13.6, 'max_final': 2, 'new_particles_only': True}
+decays = {'max_body': 2, 'precision': 0.01, 'min_br': 1e-8}
+output = '../../output'
+
+_metadata = '.model_metadata/9f1ac38dfa8dda171883902d561fee88b84bb2204d8e595c15144fbcaf14094c.json'

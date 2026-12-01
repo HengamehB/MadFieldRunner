@@ -1,0 +1,14 @@
+[
+  {"diagrams":1,"final_pdgs":[-9500002],"id":"C0001","process":"p p > ybar","selected":true},
+  {"diagrams":3,"final_pdgs":[-9500001],"id":"C0002","process":"p p > xbar","selected":true},
+  {"diagrams":3,"final_pdgs":[9500001],"id":"C0003","process":"p p > x","selected":true},
+  {"diagrams":1,"final_pdgs":[9500002],"id":"C0004","process":"p p > y","selected":true},
+  {"diagrams":1,"final_pdgs":[-9500002,-9500001],"id":"C0005","process":"p p > ybar xbar","selected":true},
+  {"diagrams":3,"final_pdgs":[-9500002,9500001],"id":"C0006","process":"p p > ybar x","selected":true},
+  {"diagrams":20,"final_pdgs":[-9500002,9500002],"id":"C0007","process":"p p > ybar y","selected":true},
+  {"diagrams":1,"final_pdgs":[-9500001,-9500001],"id":"C0008","process":"p p > xbar xbar","selected":true},
+  {"diagrams":31,"final_pdgs":[-9500001,9500001],"id":"C0009","process":"p p > xbar x","selected":true},
+  {"diagrams":3,"final_pdgs":[-9500001,9500002],"id":"C0010","process":"p p > xbar y","selected":true},
+  {"diagrams":1,"final_pdgs":[9500001,9500001],"id":"C0011","process":"p p > x x","selected":true},
+  {"diagrams":1,"final_pdgs":[9500001,9500002],"id":"C0012","process":"p p > x y","selected":true}
+]

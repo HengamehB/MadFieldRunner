@@ -1,0 +1,340 @@
+{
+  "all_rates_complete": true,
+  "artifact_schema": "madgraph-step-artifact-v1",
+  "cache_rejections": [],
+  "complete": true,
+  "current_tables": {
+    "cross_sections": {
+      "csv": {
+        "path": "cross_sections.csv",
+        "sha256": "f2c018f04d5c550d8b2533e3631cac6aad625ec41a393112db59d367a61ffa8a",
+        "source_sha256": "3ce8fefcf5cba0736d1bd8d3ad422711c48ad5a5e19dc10df7d0bdb8bfcee11a"
+      },
+      "json": {
+        "path": "cross_sections.json",
+        "sha256": "d759f57c11704dd16be9b4cfb0b0e581ddde123af74d6c6806f5b985a99067c3",
+        "source_sha256": "4b91fd474920c4c12f705766772637e75c3fec865b124ff98e00a321aaa79548"
+      }
+    },
+    "decays": {
+      "csv": {
+        "path": "decays.csv",
+        "sha256": "454b681ee9628bbff9bc4eaa0719ab39d3da69f1e11af8f7b8ccb1ed9a29b735"
+      },
+      "json": {
+        "path": "decays.json",
+        "sha256": "9a525066b26f5ab50d476ec1406abdbcc725533f878baadefbb72ba43007bc2a",
+        "source_sha256": "6435a92760a579733db62c8798680ea9be086dc79f27b2aae85c8477bd77c562"
+      }
+    },
+    "production_channels": {
+      "csv": {
+        "path": "production_channels.csv",
+        "sha256": "c3c5500998d4af6e2ccc78449304a3a13c1ada0a40d7ffb2b19b1142ce929291"
+      },
+      "json": {
+        "path": "production_channels.json",
+        "sha256": "b8c041af3e8f327ce5d8765f0ac30405e5e8e5d5f310c5788a03ae6073b57be1"
+      }
+    },
+    "ranking": {
+      "csv": {
+        "path": "exports/da4830464b99e218cd99c49b/ranking.csv",
+        "sha256": "0f57d12e6053879b4e795c65824db3d3e9eb90fae84b1cac7ca3661af69c315a",
+        "size_bytes": 7794,
+        "stat": {
+          "ctime_ns": 1796082946120967857,
+          "mtime_ns": 1796082946105394273,
+          "size_bytes": 7794
+        }
+      },
+      "json": {
+        "path": "exports/da4830464b99e218cd99c49b/ranking.json",
+        "sha256": "3bcf39efc85ce56c655d7c2c7bcf5d736ddf8da7ca5a7f5c2baf2df470b8bee6",
+        "size_bytes": 16841,
+        "stat": {
+          "ctime_ns": 1796082946119161472,
+          "mtime_ns": 1796082946099184364,
+          "size_bytes": 16841
+        }
+      }
+    },
+    "total_widths": {
+      "csv": {
+        "path": "total_widths.csv",
+        "sha256": "efca007214e754ba654b2a954b56f9038ea7bce4d25680555379aa1df41eb34e"
+      },
+      "json": {
+        "path": "total_widths.json",
+        "sha256": "683e73ae2dcae1070b79ee79dcbc9b511e46302cdb49c01c9cc769eaccc2cd3f"
+      }
+    }
+  },
+  "discovery_complete": true,
+  "explicit_results_file": "explicit_decay_results.json",
+  "export_complete": true,
+  "failures": [],
+  "history_counts": {
+    "calculated": 21,
+    "discovery_complete": true,
+    "fingerprint": "13114be587a9115bf1b7c05c38366273534f192fdedd333a1491a33c2ed840fe",
+    "revision": 49,
+    "total": 21
+  },
+  "history_exports": {
+    "complete": true,
+    "counts": {
+      "calculated": 21,
+      "discovery_complete": true,
+      "fingerprint": "13114be587a9115bf1b7c05c38366273534f192fdedd333a1491a33c2ed840fe",
+      "revision": 49,
+      "total": 21
+    },
+    "files": {
+      "history_nodes.json": {
+        "path": "exports/da4830464b99e218cd99c49b/history_nodes.json",
+        "sha256": "39c988e3cd29fffb8b755582354359e26b7d372c85d38cf5769afa75faaffafa",
+        "size_bytes": 2310,
+        "stat": {
+          "ctime_ns": 1796082946124006874,
+          "mtime_ns": 1796082946110905928,
+          "size_bytes": 2310
+        }
+      },
+      "ranking.csv": {
+        "path": "exports/da4830464b99e218cd99c49b/ranking.csv",
+        "sha256": "0f57d12e6053879b4e795c65824db3d3e9eb90fae84b1cac7ca3661af69c315a",
+        "size_bytes": 7794,
+        "stat": {
+          "ctime_ns": 1796082946120967857,
+          "mtime_ns": 1796082946105394273,
+          "size_bytes": 7794
+        }
+      },
+      "ranking.json": {
+        "path": "exports/da4830464b99e218cd99c49b/ranking.json",
+        "sha256": "3bcf39efc85ce56c655d7c2c7bcf5d736ddf8da7ca5a7f5c2baf2df470b8bee6",
+        "size_bytes": 16841,
+        "stat": {
+          "ctime_ns": 1796082946119161472,
+          "mtime_ns": 1796082946099184364,
+          "size_bytes": 16841
+        }
+      }
+    },
+    "identity": "da4830464b99e218cd99c49b7aa5f9e39c77f402c8fcf2b04dfbf10983f1fd4f",
+    "schema": "history-exports-v1",
+    "source": {
+      "file_stat": {
+        "ctime_ns": 1796082945982227648,
+        "mtime_ns": 1796082945982227648,
+        "size_bytes": 57344
+      },
+      "fingerprint": "13114be587a9115bf1b7c05c38366273534f192fdedd333a1491a33c2ed840fe",
+      "path": "histories/dffaead7833c5c057cdd/histories.sqlite",
+      "path_base": "run",
+      "revision": 49,
+      "schema": "table-hadronic-history-store-v4",
+      "sha256": "4625c155ea173df5e18745bafccf264444f728c9b421ad75723188601fc817af"
+    }
+  },
+  "history_store": {
+    "file_stat": {
+      "ctime_ns": 1796082945982227648,
+      "mtime_ns": 1796082945982227648,
+      "size_bytes": 57344
+    },
+    "fingerprint": "13114be587a9115bf1b7c05c38366273534f192fdedd333a1491a33c2ed840fe",
+    "path": "histories/dffaead7833c5c057cdd/histories.sqlite",
+    "path_base": "run",
+    "revision": 49,
+    "schema": "table-hadronic-history-store-v4",
+    "sha256": "4625c155ea173df5e18745bafccf264444f728c9b421ad75723188601fc817af"
+  },
+  "input_file": "input.txt",
+  "model": "sample_model",
+  "physics_fingerprint": "32454a12fc3eebc5914f53ab0a8203eb44b82654ab76240adf6cf10a7d398356",
+  "production_scope": {
+    "discovered_count": 12,
+    "selected_ids": [
+      "C0001",
+      "C0002",
+      "C0003",
+      "C0004",
+      "C0005",
+      "C0006",
+      "C0007",
+      "C0008",
+      "C0009",
+      "C0010",
+      "C0011",
+      "C0012"
+    ]
+  },
+  "publication": {
+    "description": "The linked tables are public copies of this completed run. Paths to internal working files are relative to the original run. Numerical results are preserved. A source_sha256 value identifies a table before machine-specific paths were removed.",
+    "schema": "static-report-v1"
+  },
+  "report_notices": [
+    "x > u~ d~: retained perturbative partial width 0.080373 GeV below the QCD scale; hadronization may matter.",
+    "y > x x: retained perturbative partial width 0.0095493 GeV below the QCD scale; hadronization may matter.",
+    "y > d d: retained perturbative partial width 0.00099472 GeV below the QCD scale; hadronization may matter.",
+    "Hadronic branching fractions use inclusive calculated total widths. Omitted probability includes vetoed modes and allowed modes below min_br. The width card retains both.",
+    "Adaptive precision and the maximum body multiplicity can leave uncomputed contributions. Their probability is unknown; reported BRs use the computed total, not a guaranteed physical total."
+  ],
+  "requested_complete": true,
+  "requested_rates_complete": true,
+  "requested_scope": "all",
+  "run_id": "32454a12fc3eebc5914f",
+  "schema": "madgraph-step-run-v1",
+  "selected_integrations_complete": true,
+  "settings": {
+    "collider": {
+      "accuracy": 0.01,
+      "draa": 0.4,
+      "draj": 0.4,
+      "dral": 0.4,
+      "drjj": 0.4,
+      "drjl": 0.4,
+      "drll": 0.4,
+      "dynamical_scale_choice": 3,
+      "energy_tev": 13.6,
+      "etaa": 2.5,
+      "etaj": 5.0,
+      "etal": 2.5,
+      "max_final": 2,
+      "max_tree_signatures": 250000,
+      "new_particles_only": true,
+      "parton_pdgs": [
+        21,
+        1,
+        -1,
+        2,
+        -2,
+        3,
+        -3,
+        4,
+        -4,
+        5,
+        -5
+      ],
+      "pdf": "nn23lo1",
+      "pta": 20.0,
+      "ptj": 20.0,
+      "ptl": 10.0,
+      "seed": 1
+    },
+    "decays": {
+      "max_body": 2,
+      "min_br": 1e-08,
+      "precision": 0.01
+    },
+    "explicit_decays": {
+      "bwcutoff": 15.0,
+      "cut_decays": false,
+      "history_ids": []
+    },
+    "final_state_selection": "hadronic",
+    "prompt_ctau_max_mm": null,
+    "ranking": {
+      "batch_size": 1000,
+      "max_depth": 12,
+      "max_render_nodes": 10000,
+      "max_width_mass_ratio": 0.01,
+      "memory_mb": 64,
+      "min_relative_rate": 0.0001,
+      "threshold_widths": 5.0
+    },
+    "terminal_top": true
+  },
+  "stage_fingerprints": {
+    "channels": "e47d95ead05950573df8561cd83ef0022f054cf9f1b3997601b7da919cf68b08",
+    "decays": "7a020479fd13816575bc817ca981e5ee8e7162d67b8c7c88efd4f0f3586488d6",
+    "explicit_decays": "083b4c22a243295f49ac1e4513c9972248b9e5840505ec482385880b668a3f31",
+    "export": "801efcfc7e616312d63a572d7098ddf1c6e75c80867d3d5497df7488d6d407b6",
+    "histories": "dffaead7833c5c057cdd064460c67fea629119804284c0c42719de477c0aef4b",
+    "rates": "a2e34d410a5a1851b8fba28c310e14b8d28612eac38667ca3276feddc76c87a8"
+  },
+  "status": "complete",
+  "table_decay_check": {
+    "failures": [],
+    "passed": true,
+    "prompt_ctau_max_mm": null,
+    "scope": "tree-level on-shell hadronic two-body",
+    "selection": "table-hadronic-two-body-v2",
+    "states": [
+      {
+        "ctau_mm": 2.455140163985418e-12,
+        "mass_gev": 400.0,
+        "name": "x",
+        "pdg": 9500001,
+        "qualifying_modes": [
+          {
+            "branching_ratio": 1.0,
+            "daughters": [
+              -2,
+              -1
+            ],
+            "names": [
+              "u~",
+              "d~"
+            ],
+            "width_gev": 0.080373
+          }
+        ],
+        "role": "X",
+        "width_gev": 0.080373
+      },
+      {
+        "ctau_mm": 1.871458707400024e-11,
+        "mass_gev": 1000.0,
+        "name": "y",
+        "pdg": 9500002,
+        "qualifying_modes": [
+          {
+            "branching_ratio": 0.9056603,
+            "daughters": [
+              9500001,
+              9500001
+            ],
+            "names": [
+              "x",
+              "x"
+            ],
+            "width_gev": 0.009549300316405999
+          }
+        ],
+        "role": "Y",
+        "width_gev": 0.01054402
+      }
+    ]
+  },
+  "uncomputed_production_ids": [],
+  "updated_at": "2026-11-30T23:55:46.141308+00:00",
+  "vacuum": {
+    "analysis": "fixed_sm",
+    "assumptions": {
+      "higgs_mass_gev": 125.0,
+      "higgs_mixing": false,
+      "higgs_vev_gev": 246.22056907348588,
+      "lambda_h": 0.12886689630821146,
+      "mu_h_squared": 7812.5,
+      "scalar_vevs": {
+        "X": 0.0,
+        "Y": 0.0
+      }
+    },
+    "boundedness": "not_evaluated",
+    "global_minimum": null,
+    "loop_stability": "not_evaluated",
+    "potential_minimized": false,
+    "schema": "fixed-sm-v1",
+    "search_complete": false,
+    "status": "assumed_fixed_sm",
+    "vacuum_lifetime": "not_evaluated",
+    "warnings": [
+      "The SM electroweak vacuum and zero new-scalar VEVs are assumed; the scalar potential is not minimized. Global stability, boundedness and vacuum lifetime are not established."
+    ]
+  },
+  "vacuum_status": "assumed_fixed_sm"
+}

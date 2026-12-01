@@ -1,0 +1,13 @@
+id,process,final_pdgs,diagrams,selected
+C0001,p p > ybar,[-9500002],1,True
+C0002,p p > xbar,[-9500001],3,True
+C0003,p p > x,[9500001],3,True
+C0004,p p > y,[9500002],1,True
+C0005,p p > ybar xbar,"[-9500002, -9500001]",1,True
+C0006,p p > ybar x,"[-9500002, 9500001]",3,True
+C0007,p p > ybar y,"[-9500002, 9500002]",20,True
+C0008,p p > xbar xbar,"[-9500001, -9500001]",1,True
+C0009,p p > xbar x,"[-9500001, 9500001]",31,True
+C0010,p p > xbar y,"[-9500001, 9500002]",3,True
+C0011,p p > x x,"[9500001, 9500001]",1,True
+C0012,p p > x y,"[9500001, 9500002]",1,True

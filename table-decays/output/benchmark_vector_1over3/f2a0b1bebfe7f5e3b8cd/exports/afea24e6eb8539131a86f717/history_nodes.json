@@ -1,0 +1,47 @@
+{
+  "nodes": [
+    {"branching_ratio":1.0,"children":[],"final_counts":[[1,1]],"flags":[],"key":"3b42d8202c01be60bcf90d261fa59c3eb473119558c0545e4fb85700a53b51da","node_id":1,"pdg":1},
+    {"branching_ratio":1.0,"children":[],"final_counts":[[2,1]],"flags":[],"key":"9d12e57138a1b38b14208aefd3aa9198c2630541daa069fe99724aa194558f60","node_id":2,"pdg":2},
+    {"branching_ratio":1.0,"children":[1,2],"final_counts":[[1,1],[2,1]],"flags":[],"key":"9deaafbd66bdd5c910aa4e4ce0bb7a2794cbf16bce67817dd203432d5a9201cf","node_id":3,"pdg":-9500001},
+    {"branching_ratio":1.0,"children":[],"final_counts":[[-2,1]],"flags":[],"key":"ba9ee1c015241b1fbf43a76cf59cdbe649cf0531a5652a16c78fa93d4e94cd1a","node_id":4,"pdg":-2},
+    {"branching_ratio":1.0,"children":[],"final_counts":[[-1,1]],"flags":[],"key":"8dbbeb14b36f121cae84d909a6f44db56769651b2111c1e1db38f79e205d6efb","node_id":5,"pdg":-1},
+    {"branching_ratio":1.0,"children":[5,4],"final_counts":[[-2,1],[-1,1]],"flags":[],"key":"7ddcfa645d77cc706a43aec4cce63866680cf4342a197c3dcffbf62427e7a23e","node_id":6,"pdg":9500001},
+    {"branching_ratio":1.0,"children":[],"final_counts":[[21,1]],"flags":[],"key":"1a4e7a8b789e00856a5be4a9571aef936eaeb6ff8f014ac13756d39429bd09a6","node_id":7,"pdg":21},
+    {"branching_ratio":1.0,"children":[],"final_counts":[[-5,1]],"flags":[],"key":"51daf18994c9f478ede455434b505bb84aadb06d9052fc810cac0539164a2ce0","node_id":8,"pdg":-5},
+    {"branching_ratio":1.0,"children":[],"final_counts":[[5,1]],"flags":[],"key":"b7dbfb98dfca51677c38881e4aa718b86ac498195ff02b1a03970d69f3a7b1c4","node_id":9,"pdg":5},
+    {"branching_ratio":1.0,"children":[],"final_counts":[[-4,1]],"flags":[],"key":"de104a83b727f3e285cb7b095d04b53f3b6e39d1fa916ec46c5eb7c49d633014","node_id":10,"pdg":-4},
+    {"branching_ratio":1.0,"children":[],"final_counts":[[4,1]],"flags":[],"key":"8b6dcd445b0d22bb91b5ab86a931e273e6c147d1d91b847f024c13500eb40c70","node_id":11,"pdg":4},
+    {"branching_ratio":1.0,"children":[],"final_counts":[[-3,1]],"flags":[],"key":"eceda007333c5cbb36ed21b07f1227b8eb3a8574f389671dc757fea362f99da2","node_id":12,"pdg":-3},
+    {"branching_ratio":1.0,"children":[],"final_counts":[[3,1]],"flags":[],"key":"8baa36b702cc582eb13c8c3c2af3c8f7bd3cf4f13f64c300ea812c30e9aa0a69","node_id":13,"pdg":3},
+    {"branching_ratio":0.1504312,"children":[8,9],"final_counts":[[-5,1],[5,1]],"flags":["z: Γ/m > 0.01"],"key":"0433acb67c2cedf705debb63503632328e0f4e6e9a4fb151f9bc8c28b5fb4a70","node_id":14,"pdg":23},
+    {"branching_ratio":0.1177061,"children":[11,10],"final_counts":[[-4,1],[4,1]],"flags":["z: Γ/m > 0.01"],"key":"bfca275bdda550463098025e6462a576cd343c52ab269c68b9276a1ef0855734","node_id":15,"pdg":23},
+    {"branching_ratio":0.1520733,"children":[13,12],"final_counts":[[-3,1],[3,1]],"flags":["z: Γ/m > 0.01"],"key":"0f325f45f447da3abafa4bba0e8d26edf3306776122df931daa1fafbf13677a4","node_id":16,"pdg":23},
+    {"branching_ratio":0.1178263,"children":[2,4],"final_counts":[[-2,1],[2,1]],"flags":["z: Γ/m > 0.01"],"key":"33a0517bd2a2df1161384d82b906b105b914790831ea79a06337c46a0c1e1aa8","node_id":17,"pdg":23},
+    {"branching_ratio":0.1520733,"children":[1,5],"final_counts":[[-1,1],[1,1]],"flags":["z: Γ/m > 0.01"],"key":"2c5786b107bd6f1e12e2625f9887d93ae99d52ee225797ec70d45e2014c1214f","node_id":18,"pdg":23},
+    {"branching_ratio":0.9902626000000001,"children":[7,3],"final_counts":[[1,1],[2,1],[21,1]],"flags":[],"key":"e8ed0fe82cd12fc5ca055fc4177708de994515a750c37e7090196b6abe6c7d82","node_id":19,"pdg":-9500002},
+    {"branching_ratio":0.0003499171117328,"children":[14,3],"final_counts":[[-5,1],[1,1],[2,1],[5,1]],"flags":["z: Γ/m > 0.01"],"key":"959fb80830d7314a1279d766fe4869295327a630ea2da40611abc4b69e282a0d","node_id":20,"pdg":-9500002},
+    {"branching_ratio":0.00027379545297339996,"children":[3,15],"final_counts":[[-4,1],[1,1],[2,1],[4,1]],"flags":["z: Γ/m > 0.01"],"key":"b4f1d262188f532b73cc3b308e33fc8709f9413d891641c294a70dab60e2a15a","node_id":21,"pdg":-9500002},
+    {"branching_ratio":0.00035373679069019995,"children":[16,3],"final_counts":[[-3,1],[1,1],[2,1],[3,1]],"flags":["z: Γ/m > 0.01"],"key":"ec2d2d0024fe732cf738e5bb1eb9753e1e10794f24b25268609d1a99efbb0ecd","node_id":22,"pdg":-9500002},
+    {"branching_ratio":0.00027407504947219997,"children":[17,3],"final_counts":[[-2,1],[1,1],[2,2]],"flags":["z: Γ/m > 0.01"],"key":"1208b298ed25df8e50454835db8493023f63155381063cc2288473898090f304","node_id":23,"pdg":-9500002},
+    {"branching_ratio":0.00035373679069019995,"children":[18,3],"final_counts":[[-1,1],[1,2],[2,1]],"flags":["z: Γ/m > 0.01"],"key":"0178a3dae2d8d7ceb8d5ad5a05e2219ee50bcdb7151a2001479f61013c5036eb","node_id":24,"pdg":-9500002},
+    {"branching_ratio":0.9902626000000001,"children":[7,6],"final_counts":[[-2,1],[-1,1],[21,1]],"flags":[],"key":"b5384ba8c995664e7260cb45563a4704a7fad8f28f6824ed0c2b2339216781ec","node_id":25,"pdg":9500002},
+    {"branching_ratio":0.0003499171117328,"children":[14,6],"final_counts":[[-5,1],[-2,1],[-1,1],[5,1]],"flags":["z: Γ/m > 0.01"],"key":"7b6e37bb320204a9ec61ad382a0574b011f721bdfa4146f6516621525122c0f1","node_id":26,"pdg":9500002},
+    {"branching_ratio":0.00027379545297339996,"children":[6,15],"final_counts":[[-4,1],[-2,1],[-1,1],[4,1]],"flags":["z: Γ/m > 0.01"],"key":"040a058a94765d0571f95a5753af5ed2bd8a610be20168bf2379282987dd03ae","node_id":27,"pdg":9500002},
+    {"branching_ratio":0.00035373679069019995,"children":[16,6],"final_counts":[[-3,1],[-2,1],[-1,1],[3,1]],"flags":["z: Γ/m > 0.01"],"key":"a884584f9baf0473f9ca5d5f0c6115d17075c5a6ff2591f13cf436ef83fae5b6","node_id":28,"pdg":9500002},
+    {"branching_ratio":0.00027407504947219997,"children":[17,6],"final_counts":[[-2,2],[-1,1],[2,1]],"flags":["z: Γ/m > 0.01"],"key":"6ef43ab3e313d490b1ac2e5de86777765e3ca51cd36f585231a9b172a020aa20","node_id":29,"pdg":9500002},
+    {"branching_ratio":0.00035373679069019995,"children":[18,6],"final_counts":[[-2,1],[-1,2],[1,1]],"flags":["z: Γ/m > 0.01"],"key":"d0000ef3ae110981bf2f2f8ac73e2b37cca415e85bcb16300a8cacc466aadf2b","node_id":30,"pdg":9500002}
+  ],
+  "source": {
+    "file_stat": {
+      "ctime_ns": 1796111520233009523,
+      "mtime_ns": 1796111520233009523,
+      "size_bytes": 73728
+    },
+    "fingerprint": "78c149cacae9f5232a6a7dbbac4b3a38ef1cc4d2215073e4717486954121c7c3",
+    "path": "histories/d3825aa94f211285a098/histories.sqlite",
+    "path_base": "run",
+    "revision": 36,
+    "schema": "table-hadronic-history-store-v4",
+    "sha256": "6bb720bd6d39e507bdbdaea0fcc8b3c1bbf64e4ee1b654bec713668fd4bf632a"
+  }
+}

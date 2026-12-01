@@ -1,0 +1,37 @@
+[
+  {
+    "hadronic_vetoed_probability": 0.0,
+    "name": "t",
+    "omitted_probability": 0.0,
+    "pdg": 6,
+    "width_gev": 1.4669
+  },
+  {
+    "hadronic_vetoed_probability": 0.30988973,
+    "name": "z",
+    "omitted_probability": 0.30988973,
+    "pdg": 23,
+    "width_gev": 2.4116
+  },
+  {
+    "hadronic_vetoed_probability": 0.3333201,
+    "name": "w+",
+    "omitted_probability": 0.3333201,
+    "pdg": 24,
+    "width_gev": 2.00252
+  },
+  {
+    "hadronic_vetoed_probability": 0.0,
+    "name": "x",
+    "omitted_probability": 0.0,
+    "pdg": 9500001,
+    "width_gev": 0.080405
+  },
+  {
+    "hadronic_vetoed_probability": 0.007411301,
+    "name": "ybar",
+    "omitted_probability": 0.007411301,
+    "pdg": 9500002,
+    "width_gev": 0.00115838
+  }
+]

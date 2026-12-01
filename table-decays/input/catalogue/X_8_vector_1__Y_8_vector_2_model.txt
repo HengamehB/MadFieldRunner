@@ -1,0 +1,45 @@
+# Table-Decays: hadronic two-body decays of weak singlets, with X lighter than Y.
+# The charges and operator basis are prepared. Choose your decay operators and coefficients.
+# To calculate rates, run ./run.sh run input/catalogue/X_8_vector_1__Y_8_vector_2_model.txt
+
+X = {'spin': 'vector', 'su2': 1, 'su3': '8', 'hypercharge': '1', 'boson_kind': 'complex'}
+Y = {'spin': 'vector', 'su2': 1, 'su3': '8', 'hypercharge': '2', 'boson_kind': 'complex'}
+sm_generations = 3
+compiler_limits = {}
+
+# Available hypercharges (X, Y)
+# ('1', '2')   X → d~ u    Y → X X
+# End hypercharge choices
+selected_hypercharge = ('1', '2')
+
+# Begin selected operator basis
+operators = {
+    'X X†': {'enabled': True, 'coefficient': 40000.0},  # GeV^2
+    'Y Y†': {'enabled': True, 'coefficient': 360000.0},  # GeV^2
+    'G+ X X†': {'enabled': False, 'coefficient': [0.01, 0.01]},  # dimensionless
+    'G+ Y Y†': {'enabled': False, 'coefficient': [0.01, 0.01]},  # dimensionless
+    'X X† Y Y†': {'enabled': False, 'coefficient': None},  # dimensionless; compiler limitation: see inputs
+    'X^2 X†^2': {'enabled': False, 'coefficient': None},  # dimensionless; compiler limitation: see inputs
+    'Y^2 Y†^2': {'enabled': False, 'coefficient': None},  # dimensionless; compiler limitation: see inputs
+    'D(X) D(X†)': {'enabled': True, 'coefficient': [-1.0, 0.0, 1.0, 0.0]},  # dimensionless
+    'D(Y) D(Y†)': {'enabled': True, 'coefficient': [-1.0, 0.0, 1.0, 0.0]},  # dimensionless
+}
+decay_operators = {
+    'X dc† uc': {'enabled': False, 'coefficient': 0.01},  # dimensionless; first-generation quarks; X → d~ u
+    'D(X) X Y†': {'enabled': False, 'coefficient': [0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01]},  # dimensionless; Y → X X
+    'D(Y) X†^2': {'enabled': False, 'coefficient': [0.01, 0.01, 0.01, 0.01]},  # dimensionless; Y → X X
+}
+# End selected operator basis
+
+model_name = 'X_8_vector_1__Y_8_vector_2_model'
+sm_inputs = {'Gf': 1.16637e-05, 'MZ': 91.1876, 'aEWM1': 127.9, 'cabi': 0.0}
+stable_particles = []
+prompt_ctau_max_mm = None  # Optional upper bound on X proper decay length.
+# Massive matter vector; minimal covariant kinetic term, no extra magnetic interaction by default.
+vector_specifications = {'X': {'kind': 'proca'}, 'Y': {'kind': 'proca'}}
+
+collider = {'energy_tev': 13.6, 'max_final': 2, 'new_particles_only': True}
+decays = {'max_body': 2, 'precision': 0.01, 'min_br': 1e-8}
+output = '../../output'
+
+_metadata = '.model_metadata/49054b2dfa08346f838c2004f2e935392ba67978c19261991cce3648a34623d3.json'

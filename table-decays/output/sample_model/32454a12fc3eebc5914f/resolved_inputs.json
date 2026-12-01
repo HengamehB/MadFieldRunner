@@ -1,0 +1,57 @@
+{
+  "coefficients": {
+    "O0001": -160000.0,
+    "O0002": -1000000.0,
+    "O0003": 20.0,
+    "O0007": [
+      0.01,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "O0009": [
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "O0012": [
+      0.01,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "O0014": 1.0,
+    "O0015": 1.0
+  },
+  "compiler_limits": {},
+  "first_generation_quarks": true,
+  "higgs_mass": 125.0,
+  "model_name": "sample_model",
+  "model_signature": "operator-inputs-v1:3ee9e34dc9a72bc88629b52219ce313eae08d9c8b0c7f237d79af7e29c92df42",
+  "sm_inputs": {
+    "Gf": 1.16637e-05,
+    "MZ": 91.1876,
+    "aEWM1": 127.9,
+    "cabi": 0.0
+  },
+  "sm_scheme": "fixed_sm",
+  "stable_particles": [],
+  "vevs": {
+    "X": 0.0,
+    "Y": 0.0
+  },
+  "widths": {
+    "X": 0.0,
+    "Y": 0.0
+  }
+}

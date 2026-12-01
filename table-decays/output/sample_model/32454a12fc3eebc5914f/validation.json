@@ -1,0 +1,44 @@
+{
+  "coverage": {
+    "O0001": "resolved and numerically normalized",
+    "O0002": "resolved and numerically normalized",
+    "O0003": "resolved and numerically normalized",
+    "O0007": "resolved and numerically normalized",
+    "O0009": "resolved and numerically normalized",
+    "O0012": "resolved and numerically normalized",
+    "O0014": "resolved and numerically normalized",
+    "O0015": "resolved and numerically normalized"
+  },
+  "external_export_validated": true,
+  "model_digest": "4c1e6b5b8d011427a4591858384a472f879a01508a94715bbb77e9b79a15bd94",
+  "parameter_card": "export/801efcfc7e616312/attempt-113f6e5d89/madgraph_import/param_card.dat",
+  "parameter_card_digest": "299fc247df6cd50610b9331aeca27becc0b162a41a56560b15738251d6fba5ec",
+  "selection": "table-hadronic-two-body-v2",
+  "status": "ufo_validated",
+  "ufo": "export/801efcfc7e616312/attempt-113f6e5d89/sample_model_UFO",
+  "vacuum": {
+    "analysis": "fixed_sm",
+    "assumptions": {
+      "higgs_mass_gev": 125.0,
+      "higgs_mixing": false,
+      "higgs_vev_gev": 246.22056907348588,
+      "lambda_h": 0.12886689630821146,
+      "mu_h_squared": 7812.5,
+      "scalar_vevs": {
+        "X": 0.0,
+        "Y": 0.0
+      }
+    },
+    "boundedness": "not_evaluated",
+    "global_minimum": null,
+    "loop_stability": "not_evaluated",
+    "potential_minimized": false,
+    "schema": "fixed-sm-v1",
+    "search_complete": false,
+    "status": "assumed_fixed_sm",
+    "vacuum_lifetime": "not_evaluated",
+    "warnings": [
+      "The SM electroweak vacuum and zero new-scalar VEVs are assumed; the scalar potential is not minimized. Global stability, boundedness and vacuum lifetime are not established."
+    ]
+  }
+}

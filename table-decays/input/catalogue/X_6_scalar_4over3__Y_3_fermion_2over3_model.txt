@@ -1,0 +1,41 @@
+# Table-Decays: hadronic two-body decays of weak singlets, with X lighter than Y.
+# The charges and operator basis are prepared. Choose your decay operators and coefficients.
+# To calculate rates, run ./run.sh run input/catalogue/X_6_scalar_4over3__Y_3_fermion_2over3_model.txt
+
+X = {'spin': 'scalar', 'su2': 1, 'su3': '6', 'hypercharge': '4/3', 'boson_kind': 'complex'}
+Y = {'spin': 'fermion', 'su2': 1, 'su3': '3', 'hypercharge': '2/3', 'fermion_kind': 'dirac'}
+sm_generations = 3
+compiler_limits = {}
+
+# Available hypercharges (X, Y)
+# ('4/3', '2/3')   X → u u    Y → X u~
+# End hypercharge choices
+selected_hypercharge = ('4/3', '2/3')
+
+# Begin selected operator basis
+operators = {
+    'X X†': {'enabled': True, 'coefficient': -40000.0},  # GeV^2
+    'Y_L Y_Rc': {'enabled': True, 'coefficient': -600.0},  # GeV
+    'X Y_L†^2': {'enabled': False, 'coefficient': 0.01},  # dimensionless
+    'X Y_Rc^2': {'enabled': False, 'coefficient': 0.01},  # dimensionless
+    'X^2 X†^2': {'enabled': False, 'coefficient': [-0.01, -0.01]},  # dimensionless
+    'D(Y_L) Y_L†': {'enabled': True, 'coefficient': 0.5},  # dimensionless
+    'D(Y_Rc) Y_Rc†': {'enabled': True, 'coefficient': 0.5},  # dimensionless
+    'D(X) D(X†)': {'enabled': True, 'coefficient': 1.0},  # dimensionless
+}
+decay_operators = {
+    'X Y_Rc uc': {'enabled': False, 'coefficient': 0.01},  # dimensionless; first-generation quarks; Y → X u~
+    'X uc^2': {'enabled': False, 'coefficient': 0.01},  # dimensionless; first-generation quarks; X → u u
+}
+# End selected operator basis
+
+model_name = 'X_6_scalar_4over3__Y_3_fermion_2over3_model'
+sm_inputs = {'Gf': 1.16637e-05, 'MZ': 91.1876, 'aEWM1': 127.9, 'cabi': 0.0}
+stable_particles = []
+prompt_ctau_max_mm = None  # Optional upper bound on X proper decay length.
+
+collider = {'energy_tev': 13.6, 'max_final': 2, 'new_particles_only': True}
+decays = {'max_body': 2, 'precision': 0.01, 'min_br': 1e-8}
+output = '../../output'
+
+_metadata = '.model_metadata/688bfb49185909ea378054382387f3dc4982e5b16f60601f6499db30181ea483.json'
