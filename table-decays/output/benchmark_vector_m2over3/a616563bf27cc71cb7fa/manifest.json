@@ -2,6 +2,12 @@
   "all_rates_complete": true,
   "artifact_schema": "madgraph-step-artifact-v1",
   "cache_rejections": [],
+  "cms_search_brief": {
+    "input_sha256": "28ccc96f160fac85e3bebd2904662349065d7348ad51b915b2856fc21531d960",
+    "path": "cms_search_brief.md",
+    "ranking_sha256": "682175f1375f8dd4a0b348f78ae98e2f64a61d1c475402fef1eb54d140019af4",
+    "sha256": "fd5028d5080c30d98b9435b83cd2fe1769d736fe82e3933125d7bdeb8cb74648"
+  },
   "complete": true,
   "current_tables": {
     "cross_sections": {
